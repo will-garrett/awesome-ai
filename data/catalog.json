@@ -4426,7 +4426,7 @@
     },
     {
       "id": "tau2-bench",
-      "name": "τ-bench (tau2-bench)",
+      "name": "\u03c4-bench (tau2-bench)",
       "section": "evals-and-observability",
       "ecosystem": "open-source",
       "category": "repo",
@@ -4938,7 +4938,7 @@
     },
     {
       "id": "harness2",
-      "name": "Harness²",
+      "name": "Harness\u00b2",
       "section": "harness-engineering",
       "ecosystem": "open-source",
       "category": "framework",
@@ -5880,24 +5880,6 @@
       ],
       "added_date": "2026-12-18",
       "updated_date": "2026-12-18",
-      "status": "active"
-    },
-    {
-      "id": "orkas-videostudio",
-      "name": "Orkas VideoStudio",
-      "section": "multimodal-and-generative",
-      "ecosystem": "open-source",
-      "category": "mcp",
-      "url": "https://github.com/Orkas-AI/Orkas-VideoStudio",
-      "description": "Local-first video production toolkit for coding agents. Its CLI and stdio MCP server inspect and edit local media, render editable timelines, and export checked MP4 files.",
-      "tags": [
-        "video-editing",
-        "mcp",
-        "cli",
-        "local-first"
-      ],
-      "added_date": "2026-12-21",
-      "updated_date": "2026-12-21",
       "status": "active"
     },
     {
@@ -8925,7 +8907,7 @@
     },
     {
       "id": "protege",
-      "name": "Protégé",
+      "name": "Prot\u00e9g\u00e9",
       "section": "ontologies-formal-verification",
       "ecosystem": "open-source",
       "category": "repo",
