@@ -5,10 +5,10 @@
 <img alt="Awesome AI" src="assets/banner.jpg" width="100%">
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
-[![Entries](https://img.shields.io/badge/545%20entries-2563EB?style=flat-square)](#explore)
+[![Entries](https://img.shields.io/badge/561%20entries-2563EB?style=flat-square)](#explore)
 [![Sections](https://img.shields.io/badge/16%20sections-0F766E?style=flat-square)](#explore)
 [![Validate](https://img.shields.io/github/actions/workflow/status/will-garrett/awesome-ai/validate.yml?branch=master&style=flat-square)](https://github.com/will-garrett/awesome-ai/actions/workflows/validate.yml)
-[![Updated](https://img.shields.io/badge/updated-2026--12--22-334155?style=flat-square)](#breakdown)
+[![Updated](https://img.shields.io/badge/updated-2026--12--23-334155?style=flat-square)](#breakdown)
 
 A curated directory of AI engineering tools, organized by what they are for. Each link goes to the project itself.
 
@@ -22,22 +22,22 @@ A curated directory of AI engineering tools, organized by what they are for. Eac
 
 | Category | Entries | Focus |
 | --- | ---: | --- |
-| 🧠 [Local Models & Inference](#local-models) | 36 | Runtimes and engines for running, serving, and fine-tuning models on your own hardware. |
-| 🔌 [MCPs & Protocol Tools](#mcps) | 43 | The Model Context Protocol specification, official SDKs, and servers that expose tools to hosts. |
+| 🧠 [Local Models & Inference](#local-models) | 38 | Runtimes and engines for running, serving, and fine-tuning models on your own hardware. |
+| 🔌 [MCPs & Protocol Tools](#mcps) | 46 | The Model Context Protocol specification, official SDKs, and servers that expose tools to hosts. |
 | 💻 [Coding Agents & AI IDEs](#coding-agents) | 37 | Terminal and editor products for writing, reviewing, and shipping code with a model. |
-| 🛠️ [Harness Engineering](#harness-engineering) | 46 | Sandboxes, agent loops, computer-use runtimes, and durable execution for agents. |
-| 🧰 [Agentic Tooling & Memory](#agentic-tooling) | 30 | Memory, search, browsers, and tools that agents use while they work. |
-| 🧩 [Skills & Plugins](#skills-and-plugins) | 53 | Portable skills, plugin marketplaces, and project instruction files. |
-| 📦 [SDKs & APIs](#sdks-and-apis) | 40 | Client libraries, HTTP APIs, and gateways for calling models. |
+| 🛠️ [Harness Engineering](#harness-engineering) | 49 | Sandboxes, agent loops, computer-use runtimes, and durable execution for agents. |
+| 🧰 [Agentic Tooling & Memory](#agentic-tooling) | 31 | Memory, search, browsers, and tools that agents use while they work. |
+| 🧩 [Skills & Plugins](#skills-and-plugins) | 55 | Portable skills, plugin marketplaces, and project instruction files. |
+| 📦 [SDKs & APIs](#sdks-and-apis) | 42 | Client libraries, HTTP APIs, and gateways for calling models. |
 | 🕸️ [Agent Frameworks & Orchestration](#agent-frameworks) | 40 | Libraries for tools, handoffs, workflows, and multi-step orchestration. |
 | 📚 [RAG, Vector DBs & Knowledge](#rag-and-knowledge) | 26 | Vector databases, retrieval pipelines, and document parsing for grounded answers. |
 | 🧮 [Ontologies & Formal Verification](#ontologies-formal-verification) | 24 | Ontology engines, semantic knowledge graphs, and theorem provers that give AI systems structured, checkable knowledge. |
-| 📈 [Evals & Observability](#evals-and-observability) | 33 | Tracing, evaluation, scoring, and memory for systems running in production. |
+| 📈 [Evals & Observability](#evals-and-observability) | 34 | Tracing, evaluation, scoring, and memory for systems running in production. |
 | 🏗️ [System Design & AI Architecture](#system-design-and-architecture) | 25 | Courses, primers, and infrastructure for designing and serving AI systems. |
 | 🎯 [Training, Fine-Tuning & Data](#training-and-fine-tuning) | 25 | Frameworks and recipes for pre-training, fine-tuning, and post-training models. |
 | 🗂️ [Training Data & Dataset Pipelines](#training-data-and-pipelines) | 25 | Curation, labeling, synthetic data, and pipelines that prepare training sets. |
 | 🎨 [Multimodal, Voice & Media](#multimodal-and-generative) | 32 | Speech, vision, image, video, music, and 3D generation models and tools. |
-| 💬 [AI Apps, Chat UIs & Workflows](#apps-and-workflows) | 30 | Chat interfaces, app builders, and workflow platforms for using models. |
+| 💬 [AI Apps, Chat UIs & Workflows](#apps-and-workflows) | 32 | Chat interfaces, app builders, and workflow platforms for using models. |
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
@@ -64,10 +64,10 @@ The directory follows the stack from models and data through protocols, agents, 
 
 | Ecosystem | Share | Count |
 | --- | --- | ---: |
-| Open Source | `█████████░░░` 76% | 416 |
-| Cross-Ecosystem | `██░░░░░░░░░░` 13% | 72 |
-| Claude | `█░░░░░░░░░░░` 5% | 27 |
-| OpenAI | `█░░░░░░░░░░░` 4% | 21 |
+| Open Source | `█████████░░░` 75% | 420 |
+| Cross-Ecosystem | `██░░░░░░░░░░` 14% | 80 |
+| Claude | `█░░░░░░░░░░░` 5% | 29 |
+| OpenAI | `█░░░░░░░░░░░` 4% | 23 |
 | Grok Build | `█░░░░░░░░░░░` 2% | 9 |
 
 </details>
@@ -78,7 +78,7 @@ The directory follows the stack from models and data through protocols, agents, 
 
 ## 🧠 Local Models & Inference
 
-*36 entries · Runtimes and engines for running, serving, and fine-tuning models on your own hardware.*
+*38 entries · Runtimes and engines for running, serving, and fine-tuning models on your own hardware.*
 
 - **[Ollama](https://github.com/ollama/ollama)** - Run and serve open-weight LLMs locally with a simple CLI and REST API. (`ollama`, `local`, `inference`)
 - **[llama.cpp](https://github.com/ggml-org/llama.cpp)** - C/C++ inference engine for GGUF models on CPU and GPU, with an OpenAI-compatible server. (`llama-cpp`, `gguf`, `inference`)
@@ -116,6 +116,8 @@ The directory follows the stack from models and data through protocols, agents, 
 - **[DeepInfer](https://github.com/deepseek-ai/DeepInfer)** - DeepSeek's offline inference framework, described as powering its production services; this release supports only DeepSeek-V4.1-Flash on NVIDIA SM100 GPUs or Ascend 950 NPUs, and omits the KV cache and prefill/decode disaggregation a full service needs. (`deepseek`, `inference`, `offline-inference`, `moe`, `ascend`)
 - **[Colibri](https://github.com/JustVugg/colibri)** - Pure-C local engine for very large MoE models on modest hardware (8 GB RAM minimum): keeps hot experts in VRAM/RAM and streams the rest from disk, with optional CUDA, Vulkan, HIP and Metal backends, 13 model engines, a desktop shell and OpenAI-compatible server. (`moe`, `inference`, `pure-c`, `local-models`, `expert-offloading`)
 - **[Strata](https://github.com/Niko1221/Strata)** - Local AI app (desktop and terminal) with its own engine for chat, code and images on Windows, Linux and macOS; runs GGUF packs for Qwen, Muse-Glimmer, Hy4-Flash and others on NVIDIA, AMD, Intel Arc and Apple Silicon, with OpenAI/Anthropic-compatible APIs. (`local-models`, `inference`, `desktop-app`, `gpu`, `gguf`)
+- **[Basalt](https://github.com/jesdga95/basalt)** - C++/CUDA and Python local LLM inference engine targeting NVIDIA Blackwell GPUs (`sm_120` on Linux/Windows x64 and `sm_121` on DGX/RTX Spark Arm64) with MoE expert offloading to system RAM and an OpenAI- and Anthropic-compatible HTTP server (`serve/`). (`local-inference`, `blackwell`, `cuda`, `moe`, `llm-engine`)
+- **[PrivateGPT](https://github.com/zylon-ai/private-gpt)** - Open-source Python API layer (`private_gpt/`, `ui/`, `fern/`) modeled on the Claude API that sits in front of any OpenAI-compatible local inference server (Ollama, llama.cpp, vLLM) to provide RAG, skills, tools, and MCP primitives for private AI apps. (`local-models`, `private-ai`, `rag`, `api`, `python`)
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
@@ -123,7 +125,7 @@ The directory follows the stack from models and data through protocols, agents, 
 
 ## 🔌 MCPs & Protocol Tools
 
-*43 entries · The Model Context Protocol specification, official SDKs, and servers that expose tools to hosts.*
+*46 entries · The Model Context Protocol specification, official SDKs, and servers that expose tools to hosts.*
 
 - **[Model Context Protocol Specification](https://github.com/modelcontextprotocol/modelcontextprotocol)** - Specification, schema, and docs for the Model Context Protocol. (`mcp`, `specification`, `protocol`)
 - **[MCP Reference Servers](https://github.com/modelcontextprotocol/servers)** - Official reference MCP servers such as Fetch, Filesystem, Git, Memory, and Time. (`mcp`, `servers`, `reference`)
@@ -168,6 +170,9 @@ The directory follows the stack from models and data through protocols, agents, 
 - **[MCP Desktop Extensions (mcpb)](https://github.com/modelcontextprotocol/mcpb)** - MCP Bundles (MCPB, formerly DXT/Desktop Extensions): zip archives of a local MCP server plus manifest.json for one-click install. Holds the manifest spec, the `mcpb` CLI (@anthropic-ai/mcpb), loader code used by Claude desktop, and example bundles. (`mcp`, `mcpb`, `extensions`, `packaging`)
 - **[xerj](https://github.com/xerj-org/xerj)** - Single-binary Rust search engine with an Elasticsearch-compatible API: `xerj autoindex` indexes code, docs, logs, JSONL/CSV, PDFs and SQLite for BM25, vector and hybrid search, with agent memory (/_memory), MCP access, and the built-in XERJ Query-1.5 facts model. (`rust`, `search`, `bm25`, `vector-search`, `elasticsearch`)
 - **[Apify MCP Server](https://github.com/apify/apify-mcp-server)** - Apify's MCP server (hosted at mcp.apify.com with OAuth, or local stdio via npm @apify/actors-mcp-server) that lets agents search Apify Store, inspect and run its Actors for scraping, web search, maps, e-commerce and social data, and read structured results. (`mcp`, `web-scraping`, `data-extraction`, `apify`)
+- **[MCP Conformance Test Framework](https://github.com/modelcontextprotocol/conformance)** - Official TypeScript (`@modelcontextprotocol/conformance`) test runner, mock server, GitHub Action, and spec-compliance suites (`initialize`, `auth`, client/server scenarios) for validating MCP client and server implementations against the specification. (`mcp`, `testing`, `conformance`, `typescript`, `spec`)
+- **[n8n-MCP](https://github.com/czlonkowski/n8n-mcp)** - TypeScript MCP server (npm `n8n-mcp`, Docker, `ui-apps/`, SQLite `n8n-nodes.db` and `data/nodes.db`) so assistants can inspect failed n8n executions, apply partial workflow patches with snapshots, validate and test workflows, and manage credentials. (`mcp`, `n8n`, `workflow-automation`, `typescript`)
+- **[Windows-MCP](https://github.com/CursorTouch/Windows-MCP)** - Python (`uvx windows-mcp`, PyPI, `manifest.json` `.mcpb` desktop extension) MCP server giving AI agents direct Windows 10/11 desktop automation for file navigation, application control, UI interaction, and QA testing. (`mcp`, `windows`, `computer-use`, `desktop-automation`, `python`)
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
@@ -221,7 +226,7 @@ The directory follows the stack from models and data through protocols, agents, 
 
 ## 🛠️ Harness Engineering
 
-*46 entries · Sandboxes, agent loops, computer-use runtimes, and durable execution for agents.*
+*49 entries · Sandboxes, agent loops, computer-use runtimes, and durable execution for agents.*
 
 - **[E2B](https://github.com/e2b-dev/e2b)** - Open-source SDK and platform for spinning up secure, isolated sandboxes where AI agents run code and tools. (`sandbox`, `code-execution`, `firecracker`, `agents`)
 - **[Microsandbox](https://github.com/superradcompany/microsandbox)** - Local-first microVM runtime for running untrusted agent-generated code in lightweight, isolated sandboxes. (`sandbox`, `microvm`, `local-first`, `code-execution`)
@@ -269,6 +274,9 @@ The directory follows the stack from models and data through protocols, agents, 
 - **[Headroom](https://github.com/headroomlabs-ai/headroom)** - Context compression layer that shrinks tool outputs, logs, files, and RAG chunks before they reach the LLM to cut agent token usage. (`context-compression`, `tokens`, `coding-agents`, `rag`)
 - **[Microsoft FreeHand](https://github.com/microsoft/FreeHand)** - Alpha Microsoft agent harness giving a frontier model a ~200-word runtime description, one `bash` tool, and control of its own context; CLI, web UI and desktop app. No sandbox: commands run with your permissions; weaker models do better with traditional harnesses. (`microsoft`, `harness`, `bash`, `minimalist-agent`)
 - **[learn-claude-code](https://github.com/shareAI-lab/learn-claude-code)** - 17-lesson course on agent harness engineering modeled on Claude Code: each chapter (agent loop, tool use, permissions, hooks, todos, subagents, skill loading, compaction, memory, tasks, cron, teams, MCP) adds one mechanism in Python code.py, ending in an integrated harness. (`claude-code`, `harness`, `education`, `tutorial`)
+- **[TokenEconomizer](https://github.com/microsoft/TokenEconomizer)** - UC Berkeley and Microsoft Research Python package (`tokeneconomizer/`: loopguard, microskills, toolprune, ledger, trace) and harness plugins (Claude, Codex, Cursor, Pi, opencode, Hermes) for coding-agent cost control via learned micro-skills and stuck-loop redirects. (`cost-control`, `harness`, `coding-agents`, `micro-skills`, `microsoft`)
+- **[NVIDIA NOCA (Open Computer Agent)](https://github.com/NVIDIA/NOCA)** - NVIDIA-Labs Go CLI and Python target-machine controllers (`browser_controller`, `computer_controller`, `terminal_controller`, `security/`) for running and auditing AI computer-use agents across isolated desktops, browsers, and terminals alongside NVIDIA OpenShell sandboxes. (`computer-use`, `sandbox`, `nvidia`, `desktop-agent`, `security`)
+- **[RocketRide](https://github.com/rocketride-org/rocketride-server)** - Open-source AI meta-harness combining a C++ runtime engine (`nodes/`, `pipelines/`, `packages/`, `apps/`) with MCP and IDE/CLI integrations for building, staging, observing, and deploying single- and multi-agent pipelines. (`meta-harness`, `cpp`, `agent-runtime`, `mcp`, `observability`)
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
@@ -276,7 +284,7 @@ The directory follows the stack from models and data through protocols, agents, 
 
 ## 🧰 Agentic Tooling & Memory
 
-*30 entries · Memory, search, browsers, and tools that agents use while they work.*
+*31 entries · Memory, search, browsers, and tools that agents use while they work.*
 
 - **[Claude-Mem](https://github.com/thedotmack/claude-mem)** - Persistent memory for coding agents that captures what happens during sessions, compresses it, and injects relevant context into later sessions. (`memory`, `context`, `claude-code`)
 - **[Firecrawl](https://github.com/firecrawl/firecrawl)** - Knowledge infrastructure that lets agents search, read, and act on the web, returning clean content through an API, SDKs, and MCP. (`web-scraping`, `crawling`, `mcp`, `agent-data`)
@@ -308,6 +316,7 @@ The directory follows the stack from models and data through protocols, agents, 
 - **[Arcade MCP](https://github.com/ArcadeAI/arcade-mcp)** - MCP server framework and tool-development library from Arcade for building custom, authenticated tools for agents. (`mcp`, `tool-use`, `auth`)
 - **[Vercel Labs UI](https://github.com/vercel-labs/ui)** - Library of composable behaviors enabling AI agents to build, inspect, and drive next-generation interactive user interfaces. (`vercel`, `ui`, `agentic-ui`, `sdk`)
 - **[rtk](https://github.com/rtk-ai/rtk)** - Rust CLI that hooks into 18 coding agents (Claude Code, Cursor, Copilot, etc.) to rewrite shell commands and compress their output; claims up to 90% less command output, not total tokens or cost. Full edition adds a pipeline engine; a separate proxy daemon is BUSL-1.1. (`rust`, `cli`, `token-optimization`, `hooks`)
+- **[Zword](https://github.com/sai2fast/zword)** - Rust reverse-engineering engine shipping a CLI (`zword`), shared MCP server (`zword-mcp`), desktop preview (`gui/`), and bundled agent skill (`skills/zword`) that decompiles whole binaries, libraries, and firmware into typed C backed by original bytes. (`reverse-engineering`, `decompiler`, `rust`, `mcp`, `agent-skill`)
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
@@ -315,7 +324,7 @@ The directory follows the stack from models and data through protocols, agents, 
 
 ## 🧩 Skills & Plugins
 
-*53 entries · Portable skills, plugin marketplaces, and project instruction files.*
+*55 entries · Portable skills, plugin marketplaces, and project instruction files.*
 
 - **[Anthropic Agent Skills](https://github.com/anthropics/skills)** - Anthropic's public Agent Skills, including document skills (docx, pdf, pptx, xlsx), each a folder with a SKILL.md. (`anthropic`, `skills`, `agent-skills`)
 - **[Claude Code Official Plugins](https://github.com/anthropics/claude-plugins-official)** - Anthropic-maintained marketplace of Claude Code plugins, installed with /plugin install. (`anthropic`, `claude-code`, `plugins`)
@@ -370,6 +379,8 @@ The directory follows the stack from models and data through protocols, agents, 
 - **[Claude Community Plugins](https://github.com/anthropics/claude-plugins-community)** [deprecated] - Deprecated read-only mirror of Claude's community plugin marketplace: marketplace.json lists 2,272 plugins synced nightly from Anthropic's review; only 6 plugin folders are in the repo. README says it will be archived and deleted; use claude.ai/plugins. (`anthropic`, `claude-code`, `plugins`, `marketplace`, `deprecated`)
 - **[Jane Street Agent Skills](https://github.com/janestreet/agent_skills)** - Jane Street's agent skills repo, which currently holds exactly one skill: socratic-tutor, a strict personal tutor that runs a diagnostic, tracks 4-10 subskills on a 0-5 skill map, asks one question at a time, interleaves spaced review, and ends with a final assessment. (`agent-skills`, `tutoring`, `socratic-method`, `education`)
 - **[Stitch Skills](https://github.com/google-labs-code/stitch-skills)** - 16 Agent Skills for Google Stitch in three skill-only plugins: stitch-design (generate designs, extract HTML/DESIGN.md), stitch-build (React, shadcn/ui, React Native, Remotion) and stitch-utilities (design-md, prompts, stitch-loop). Requires the Stitch MCP server. (`google-labs`, `agent-skills`, `mcp`, `ui-design`)
+- **[OpenAI CodeMod](https://github.com/openai/openai-codemod)** - Codex skills-only plugin (`.codex-plugin/plugin.json` and 10 skills: assess, behaviors, brief, codemod, initialize, preflight, status, transform, verify-target, workflow) for phased code migrations tracked in GitHub Issues, Linear, Jira Cloud, ChatGPT Space, or Git records. (`codex`, `plugin`, `skills`, `code-migration`, `openai`)
+- **[Gemini API Skills](https://github.com/google-gemini/gemini-skills)** - Multi-harness plugin (`.claude-plugin`, `.codex-plugin`, `.cursor-plugin`, `.agents`, `plugin.json`) shipping six Agent Skills (`gemini-api-cli`, `gemini-api-dev`, `gemini-embeddings-rag`, `gemini-live-api-dev`, `gemini-omni-flash-api`, `genie-4-live-world`) for Gemini API work. (`gemini`, `agent-skills`, `plugin`, `google`)
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
@@ -377,7 +388,7 @@ The directory follows the stack from models and data through protocols, agents, 
 
 ## 📦 SDKs & APIs
 
-*40 entries · Client libraries, HTTP APIs, and gateways for calling models.*
+*42 entries · Client libraries, HTTP APIs, and gateways for calling models.*
 
 - **[Anthropic Python SDK](https://github.com/anthropics/anthropic-sdk-python)** - Official Python client library for the Claude API. (`anthropic`, `sdk`, `python`)
 - **[Anthropic TypeScript SDK](https://github.com/anthropics/anthropic-sdk-typescript)** - Official TypeScript/JavaScript client library for the Claude API. (`anthropic`, `sdk`, `typescript`)
@@ -419,6 +430,8 @@ The directory follows the stack from models and data through protocols, agents, 
 - **[OmniRoute](https://github.com/cheaper-inference/OmniRoute)** - Unified OpenAI-compatible inference router spanning hundreds of providers and free-tier models with smart routing and fallback. (`router`, `openai-compatible`, `inference`, `multi-provider`)
 - **[Claude Code Router](https://github.com/musistudio/claude-code-router)** - Local control plane for Claude Code and AI agents to route across models, fuse capabilities, and orchestrate tools locally. (`claude-code`, `router`, `local`, `control-plane`)
 - **[MCP Rust SDK](https://github.com/modelcontextprotocol/rust-sdk)** - Official Rust MCP SDK (RMCP) built on tokio: the `rmcp` core crate plus `rmcp-macros` for tool implementations, implementing spec 2026-07-28 while staying compatible with 2025-11-25, for building MCP servers and clients. (`mcp`, `rust`, `sdk`, `protocol`)
+- **[Anthropic CLI (ant)](https://github.com/anthropics/anthropic-cli)** - Official Go CLI (`ant`, `cmd/ant/`) for the Claude Platform API to send messages, manage agents and sessions, upload files, and script API endpoints from the terminal; also includes a `sandboxes/` dispatcher and Kubernetes image package. (`claude`, `cli`, `go`, `api`, `sandboxes`)
+- **[Gemini API CLI (gemini-api)](https://github.com/google-gemini/gemini-api-cli)** - Official Go CLI (`cmd/gemini-api/`, plus `evals/harness-comparison/`) providing stateless shell commands so coding agents like Claude Code, Codex, or Antigravity can invoke Gemini models, generate media assets, analyze files, and launch managed agents. (`gemini`, `cli`, `go`, `agent-tooling`, `google`)
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
@@ -543,7 +556,7 @@ The directory follows the stack from models and data through protocols, agents, 
 
 ## 📈 Evals & Observability
 
-*33 entries · Tracing, evaluation, scoring, and memory for systems running in production.*
+*34 entries · Tracing, evaluation, scoring, and memory for systems running in production.*
 
 - **[Promptfoo](https://github.com/promptfoo/promptfoo)** - CLI and library for testing and red-teaming LLM prompts, agents, and RAG pipelines. (`evals`, `red-teaming`)
 - **[Langfuse](https://github.com/langfuse/langfuse)** - Open-source LLM engineering platform for tracing, evals, prompt management, and metrics. (`observability`, `tracing`, `evals`)
@@ -578,6 +591,7 @@ The directory follows the stack from models and data through protocols, agents, 
 - **[NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails)** - NVIDIA library for adding programmable input, output, dialog, and execution rails to LLM applications. (`guardrails`, `safety`, `security`)
 - **[Guardrails AI](https://github.com/guardrails-ai/guardrails)** - Framework for validating and structuring LLM outputs with composable validators for safety, format, and quality. (`guardrails`, `validation`, `safety`)
 - **[PurpleLlama](https://github.com/meta-llama/PurpleLlama)** - Meta's set of LLM security tools, including Llama Guard safety classifiers, Prompt Guard injection detection, and CyberSecEval. (`guardrails`, `prompt-injection`, `security`, `red-teaming`)
+- **[OpenAI Guardrails (Python)](https://github.com/openai/openai-guardrails-python)** - Official Python 3.11+ package (`openai-guardrails`) wrapping the OpenAI Python client and integrating with the OpenAI Agents SDK to run configurable input/output safety, PII, and compliance checks. (`guardrails`, `safety`, `python`, `openai`, `agents-sdk`)
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
@@ -728,7 +742,7 @@ The directory follows the stack from models and data through protocols, agents, 
 
 ## 💬 AI Apps, Chat UIs & Workflows
 
-*30 entries · Chat interfaces, app builders, and workflow platforms for using models.*
+*32 entries · Chat interfaces, app builders, and workflow platforms for using models.*
 
 - **[Open WebUI](https://github.com/open-webui/open-webui)** - Self-hosted, extensible AI interface that runs offline and connects to Ollama, OpenAI-compatible APIs, and ACP agents. (`ui`, `self-hosted`, `ollama`, `chat`)
 - **[Dify](https://github.com/langgenius/dify)** - Open-source visual platform for building agentic workflows and RAG pipelines, publishable as web apps or APIs. (`workflow`, `rag`, `visual-builder`, `low-code`)
@@ -760,5 +774,7 @@ The directory follows the stack from models and data through protocols, agents, 
 - **[Dyad](https://github.com/dyad-sh/dyad)** - Local, open-source AI app builder and alternative to v0, Lovable, Replit, and Bolt that runs on your own machine. (`app-builder`, `local-first`, `full-stack`)
 - **[Onlook](https://github.com/onlook-dev/onlook)** - Open-source, AI-first visual design tool for building, styling, and editing React code directly on the canvas. (`app-builder`, `visual-editor`, `design-to-code`)
 - **[screenshot-to-code](https://github.com/abi/screenshot-to-code)** - AI tool that converts screenshots, mockups, and designs into clean HTML, Tailwind, React, or Vue code. (`app-builder`, `screenshot-to-code`, `ui-generation`)
+- **[Anthropic OSS Scanner](https://github.com/anthropics/oss-scanner)** - Enrollment repo (`projects/<name>`) and tools (`validate.py`, `check`, `check_build.py`, `check_qemu.py`) for Anthropic's OSS Scanner, which builds enrolled projects in isolated VMs, scans offline, and emails model-generated reports with reproducers and proposed patches. (`security`, `vulnerability-scanning`, `open-source`, `anthropic`)
+- **[Next AI Draw.io](https://github.com/DayuanJiang/next-ai-draw-io)** - Next.js web app, Electron desktop app (`electron/`), and MCP server (`packages/`, `gemini-extension.json`) for creating and iteratively editing draw.io diagrams via AI chat with versioned diffs and `.drawio`/`.png`/`.svg` export. (`diagrams`, `draw-io`, `mcp`, `nextjs`, `electron`)
 
 <p align="right"><a href="#top">↑ Back to top</a></p>

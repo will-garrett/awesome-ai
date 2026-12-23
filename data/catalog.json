@@ -9596,6 +9596,307 @@
       "added_date": "2026-12-22",
       "updated_date": "2026-12-22",
       "status": "active"
+    },
+    {
+      "id": "anthropic-oss-scanner",
+      "name": "Anthropic OSS Scanner",
+      "section": "apps-and-workflows",
+      "ecosystem": "claude",
+      "category": "repo",
+      "url": "https://github.com/anthropics/oss-scanner",
+      "description": "Enrollment repo (`projects/<name>`) and tools (`validate.py`, `check`, `check_build.py`, `check_qemu.py`) for Anthropic's OSS Scanner, which builds enrolled projects in isolated VMs, scans offline, and emails model-generated reports with reproducers and proposed patches.",
+      "tags": [
+        "security",
+        "vulnerability-scanning",
+        "open-source",
+        "anthropic"
+      ],
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
+      "status": "active"
+    },
+    {
+      "id": "anthropic-cli",
+      "name": "Anthropic CLI (ant)",
+      "section": "sdks-and-apis",
+      "ecosystem": "claude",
+      "category": "cli",
+      "url": "https://github.com/anthropics/anthropic-cli",
+      "description": "Official Go CLI (`ant`, `cmd/ant/`) for the Claude Platform API to send messages, manage agents and sessions, upload files, and script API endpoints from the terminal; also includes a `sandboxes/` dispatcher and Kubernetes image package.",
+      "tags": [
+        "claude",
+        "cli",
+        "go",
+        "api",
+        "sandboxes"
+      ],
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
+      "status": "active"
+    },
+    {
+      "id": "openai-codemod",
+      "name": "OpenAI CodeMod",
+      "section": "skills-and-plugins",
+      "ecosystem": "openai",
+      "category": "plugin",
+      "url": "https://github.com/openai/openai-codemod",
+      "description": "Codex skills-only plugin (`.codex-plugin/plugin.json` and 10 skills: assess, behaviors, brief, codemod, initialize, preflight, status, transform, verify-target, workflow) for phased code migrations tracked in GitHub Issues, Linear, Jira Cloud, ChatGPT Space, or Git records.",
+      "tags": [
+        "codex",
+        "plugin",
+        "skills",
+        "code-migration",
+        "openai"
+      ],
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
+      "status": "active"
+    },
+    {
+      "id": "openai-guardrails-python",
+      "name": "OpenAI Guardrails (Python)",
+      "section": "evals-and-observability",
+      "ecosystem": "openai",
+      "category": "sdk",
+      "url": "https://github.com/openai/openai-guardrails-python",
+      "description": "Official Python 3.11+ package (`openai-guardrails`) wrapping the OpenAI Python client and integrating with the OpenAI Agents SDK to run configurable input/output safety, PII, and compliance checks.",
+      "tags": [
+        "guardrails",
+        "safety",
+        "python",
+        "openai",
+        "agents-sdk"
+      ],
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
+      "status": "active"
+    },
+    {
+      "id": "mcp-conformance",
+      "name": "MCP Conformance Test Framework",
+      "section": "mcps",
+      "ecosystem": "cross-ecosystem",
+      "category": "framework",
+      "url": "https://github.com/modelcontextprotocol/conformance",
+      "description": "Official TypeScript (`@modelcontextprotocol/conformance`) test runner, mock server, GitHub Action, and spec-compliance suites (`initialize`, `auth`, client/server scenarios) for validating MCP client and server implementations against the specification.",
+      "tags": [
+        "mcp",
+        "testing",
+        "conformance",
+        "typescript",
+        "spec"
+      ],
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
+      "status": "active"
+    },
+    {
+      "id": "google-gemini-skills",
+      "name": "Gemini API Skills",
+      "section": "skills-and-plugins",
+      "ecosystem": "cross-ecosystem",
+      "category": "skill",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Multi-harness plugin (`.claude-plugin`, `.codex-plugin`, `.cursor-plugin`, `.agents`, `plugin.json`) shipping six Agent Skills (`gemini-api-cli`, `gemini-api-dev`, `gemini-embeddings-rag`, `gemini-live-api-dev`, `gemini-omni-flash-api`, `genie-4-live-world`) for Gemini API work.",
+      "tags": [
+        "gemini",
+        "agent-skills",
+        "plugin",
+        "google"
+      ],
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
+      "status": "active"
+    },
+    {
+      "id": "google-gemini-api-cli",
+      "name": "Gemini API CLI (gemini-api)",
+      "section": "sdks-and-apis",
+      "ecosystem": "cross-ecosystem",
+      "category": "cli",
+      "url": "https://github.com/google-gemini/gemini-api-cli",
+      "description": "Official Go CLI (`cmd/gemini-api/`, plus `evals/harness-comparison/`) providing stateless shell commands so coding agents like Claude Code, Codex, or Antigravity can invoke Gemini models, generate media assets, analyze files, and launch managed agents.",
+      "tags": [
+        "gemini",
+        "cli",
+        "go",
+        "agent-tooling",
+        "google"
+      ],
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
+      "status": "active"
+    },
+    {
+      "id": "microsoft-tokeneconomizer",
+      "name": "TokenEconomizer",
+      "section": "harness-engineering",
+      "ecosystem": "cross-ecosystem",
+      "category": "repo",
+      "url": "https://github.com/microsoft/TokenEconomizer",
+      "description": "UC Berkeley and Microsoft Research Python package (`tokeneconomizer/`: loopguard, microskills, toolprune, ledger, trace) and harness plugins (Claude, Codex, Cursor, Pi, opencode, Hermes) for coding-agent cost control via learned micro-skills and stuck-loop redirects.",
+      "tags": [
+        "cost-control",
+        "harness",
+        "coding-agents",
+        "micro-skills",
+        "microsoft"
+      ],
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
+      "status": "active"
+    },
+    {
+      "id": "nvidia-noca",
+      "name": "NVIDIA NOCA (Open Computer Agent)",
+      "section": "harness-engineering",
+      "ecosystem": "open-source",
+      "category": "framework",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "description": "NVIDIA-Labs Go CLI and Python target-machine controllers (`browser_controller`, `computer_controller`, `terminal_controller`, `security/`) for running and auditing AI computer-use agents across isolated desktops, browsers, and terminals alongside NVIDIA OpenShell sandboxes.",
+      "tags": [
+        "computer-use",
+        "sandbox",
+        "nvidia",
+        "desktop-agent",
+        "security"
+      ],
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
+      "status": "active"
+    },
+    {
+      "id": "basalt",
+      "name": "Basalt",
+      "section": "local-models",
+      "ecosystem": "open-source",
+      "category": "engine",
+      "url": "https://github.com/jesdga95/basalt",
+      "description": "C++/CUDA and Python local LLM inference engine targeting NVIDIA Blackwell GPUs (`sm_120` on Linux/Windows x64 and `sm_121` on DGX/RTX Spark Arm64) with MoE expert offloading to system RAM and an OpenAI- and Anthropic-compatible HTTP server (`serve/`).",
+      "tags": [
+        "local-inference",
+        "blackwell",
+        "cuda",
+        "moe",
+        "llm-engine"
+      ],
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
+      "status": "active"
+    },
+    {
+      "id": "n8n-mcp",
+      "name": "n8n-MCP",
+      "section": "mcps",
+      "ecosystem": "cross-ecosystem",
+      "category": "mcp",
+      "url": "https://github.com/czlonkowski/n8n-mcp",
+      "description": "TypeScript MCP server (npm `n8n-mcp`, Docker, `ui-apps/`, SQLite `n8n-nodes.db` and `data/nodes.db`) so assistants can inspect failed n8n executions, apply partial workflow patches with snapshots, validate and test workflows, and manage credentials.",
+      "tags": [
+        "mcp",
+        "n8n",
+        "workflow-automation",
+        "typescript"
+      ],
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
+      "status": "active"
+    },
+    {
+      "id": "windows-mcp",
+      "name": "Windows-MCP",
+      "section": "mcps",
+      "ecosystem": "cross-ecosystem",
+      "category": "mcp",
+      "url": "https://github.com/CursorTouch/Windows-MCP",
+      "description": "Python (`uvx windows-mcp`, PyPI, `manifest.json` `.mcpb` desktop extension) MCP server giving AI agents direct Windows 10/11 desktop automation for file navigation, application control, UI interaction, and QA testing.",
+      "tags": [
+        "mcp",
+        "windows",
+        "computer-use",
+        "desktop-automation",
+        "python"
+      ],
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
+      "status": "active"
+    },
+    {
+      "id": "rocketride-server",
+      "name": "RocketRide",
+      "section": "harness-engineering",
+      "ecosystem": "open-source",
+      "category": "framework",
+      "url": "https://github.com/rocketride-org/rocketride-server",
+      "description": "Open-source AI meta-harness combining a C++ runtime engine (`nodes/`, `pipelines/`, `packages/`, `apps/`) with MCP and IDE/CLI integrations for building, staging, observing, and deploying single- and multi-agent pipelines.",
+      "tags": [
+        "meta-harness",
+        "cpp",
+        "agent-runtime",
+        "mcp",
+        "observability"
+      ],
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
+      "status": "active"
+    },
+    {
+      "id": "zword",
+      "name": "Zword",
+      "section": "agentic-tooling",
+      "ecosystem": "cross-ecosystem",
+      "category": "engine",
+      "url": "https://github.com/sai2fast/zword",
+      "description": "Rust reverse-engineering engine shipping a CLI (`zword`), shared MCP server (`zword-mcp`), desktop preview (`gui/`), and bundled agent skill (`skills/zword`) that decompiles whole binaries, libraries, and firmware into typed C backed by original bytes.",
+      "tags": [
+        "reverse-engineering",
+        "decompiler",
+        "rust",
+        "mcp",
+        "agent-skill"
+      ],
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
+      "status": "active"
+    },
+    {
+      "id": "private-gpt",
+      "name": "PrivateGPT",
+      "section": "local-models",
+      "ecosystem": "open-source",
+      "category": "api",
+      "url": "https://github.com/zylon-ai/private-gpt",
+      "description": "Open-source Python API layer (`private_gpt/`, `ui/`, `fern/`) modeled on the Claude API that sits in front of any OpenAI-compatible local inference server (Ollama, llama.cpp, vLLM) to provide RAG, skills, tools, and MCP primitives for private AI apps.",
+      "tags": [
+        "local-models",
+        "private-ai",
+        "rag",
+        "api",
+        "python"
+      ],
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
+      "status": "active"
+    },
+    {
+      "id": "next-ai-draw-io",
+      "name": "Next AI Draw.io",
+      "section": "apps-and-workflows",
+      "ecosystem": "cross-ecosystem",
+      "category": "mcp",
+      "url": "https://github.com/DayuanJiang/next-ai-draw-io",
+      "description": "Next.js web app, Electron desktop app (`electron/`), and MCP server (`packages/`, `gemini-extension.json`) for creating and iteratively editing draw.io diagrams via AI chat with versioned diffs and `.drawio`/`.png`/`.svg` export.",
+      "tags": [
+        "diagrams",
+        "draw-io",
+        "mcp",
+        "nextjs",
+        "electron"
+      ],
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
+      "status": "active"
     }
   ]
 }
