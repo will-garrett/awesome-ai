@@ -3,6 +3,12 @@
 Dates in this file match `added_date` and `updated_date` values in `data/catalog.json`.
 The validator requires a `## YYYY-MM-DD` heading for every catalog date.
 
+## 2026-12-23
+
+### Added
+
+- 16 live-verified entries: Anthropic OSS Scanner and Next AI Draw.io in AI Apps, Chat UIs & Workflows; Anthropic CLI (ant) and Gemini API CLI (gemini-api) in SDKs & APIs; OpenAI CodeMod and Gemini API Skills in Skills & Plugins; OpenAI Guardrails (Python) in Evals & Observability; MCP Conformance Test Framework, n8n-MCP, and Windows-MCP in MCPs & Protocol Tools; TokenEconomizer, NVIDIA NOCA (Open Computer Agent), and RocketRide in Harness Engineering; Basalt and PrivateGPT in Local Models & Inference; Zword in Agentic Tooling & Memory.
+
 ## 2026-12-22
 
 ### Added
