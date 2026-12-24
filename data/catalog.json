@@ -9880,5 +9880,271 @@
       "updated_date": "2026-12-23",
       "status": "active"
     }
+,
+    {
+      "id": "cloudflare-security-audit-skill",
+      "name": "Cloudflare Security Audit Skill",
+      "section": "skills-and-plugins",
+      "ecosystem": "cross-ecosystem",
+      "category": "skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "Coding-agent skill (skills/security-audit/SKILL.md) for defensive codebase vulnerability audits, CI branch diff reviews, threat modeling, and six-phase isolated sandbox reproduction workflows.",
+      "tags": [
+        "security",
+        "audit",
+        "skills",
+        "cloudflare",
+        "ci"
+      ],
+      "added_date": "2026-12-24",
+      "updated_date": "2026-12-24",
+      "status": "active"
+    },
+    {
+      "id": "cloudflare-computer",
+      "name": "Cloudflare Computer",
+      "section": "harness-engineering",
+      "ecosystem": "open-source",
+      "category": "framework",
+      "url": "https://github.com/cloudflare/computer",
+      "description": "Virtual filesystem in a Cloudflare Durable Object (SQLite) exposing workspace.runtime across three backends: FUSE-mounted Linux Containers (computerd/capnweb), Dynamic Worker just-bash shell, and Codemode ESM.",
+      "tags": [
+        "cloudflare",
+        "sandbox",
+        "durable-objects",
+        "filesystem",
+        "runtime"
+      ],
+      "added_date": "2026-12-24",
+      "updated_date": "2026-12-24",
+      "status": "active"
+    },
+    {
+      "id": "cloudflare-sandbox-sdk",
+      "name": "Cloudflare Sandbox SDK",
+      "section": "harness-engineering",
+      "ecosystem": "open-source",
+      "category": "sdk",
+      "url": "https://github.com/cloudflare/sandbox-sdk",
+      "description": "Cloudflare @cloudflare/sandbox SDK for running untrusted or generated code in per-session Linux sandboxes on Durable Objects and Containers, with streaming Files I/O and Worker-signed S3Mount buckets.",
+      "tags": [
+        "cloudflare",
+        "sandbox",
+        "containers",
+        "sdk",
+        "isolation"
+      ],
+      "added_date": "2026-12-24",
+      "updated_date": "2026-12-24",
+      "status": "active"
+    },
+    {
+      "id": "cloudflare-code-mode-mcp",
+      "name": "Cloudflare Code Mode MCP",
+      "section": "mcps",
+      "ecosystem": "open-source",
+      "category": "mcp",
+      "url": "https://github.com/cloudflare/mcp",
+      "description": "Cloudflare Code Mode MCP server at mcp.cloudflare.com/mcp covering ~2,500 API endpoints in ~1,100 tokens via docs, search, execute, and whoami, with OAuth or API token auth.",
+      "tags": [
+        "mcp",
+        "cloudflare",
+        "code-mode",
+        "token-efficiency"
+      ],
+      "added_date": "2026-12-24",
+      "updated_date": "2026-12-24",
+      "status": "active"
+    },
+    {
+      "id": "vercel-agent-browser",
+      "name": "Vercel Agent Browser",
+      "section": "agentic-tooling",
+      "ecosystem": "cross-ecosystem",
+      "category": "cli",
+      "url": "https://github.com/vercel-labs/agent-browser",
+      "description": "Shell-driven browser automation CLI and skill suite from Vercel Labs letting AI agents open pages, inspect accessibility trees, and act on elements, with Docker support, evals, and bundled platform skills.",
+      "tags": [
+        "browser-automation",
+        "cli",
+        "accessibility-tree",
+        "vercel",
+        "agents"
+      ],
+      "added_date": "2026-12-24",
+      "updated_date": "2026-12-24",
+      "status": "active"
+    },
+    {
+      "id": "vercel-just-bash",
+      "name": "Vercel just-bash",
+      "section": "harness-engineering",
+      "ecosystem": "open-source",
+      "category": "sdk",
+      "url": "https://github.com/vercel-labs/just-bash",
+      "description": "TypeScript simulated bash for AI agents with an in-memory virtual filesystem, Unix commands, isolated per-exec shell state, sqlite3 queries, and optional curl, Python, and JS/TS runtimes.",
+      "tags": [
+        "bash",
+        "sandbox",
+        "virtual-filesystem",
+        "typescript",
+        "vercel"
+      ],
+      "added_date": "2026-12-24",
+      "updated_date": "2026-12-24",
+      "status": "active"
+    },
+    {
+      "id": "vercel-mcp-handler",
+      "name": "Vercel MCP Handler",
+      "section": "mcps",
+      "ecosystem": "open-source",
+      "category": "sdk",
+      "url": "https://github.com/vercel-labs/mcp-handler",
+      "description": "Framework-agnostic HTTP adapter turning MCP SDK v2 servers into Web-standard Request/Response handlers for Next.js, Nuxt, SvelteKit, and Hono, serving the 2026-07-28 spec with 2025 Streamable HTTP fallback.",
+      "tags": [
+        "mcp",
+        "http",
+        "typescript",
+        "vercel",
+        "adapter"
+      ],
+      "added_date": "2026-12-24",
+      "updated_date": "2026-12-24",
+      "status": "active"
+    },
+    {
+      "id": "anthropic-claude-cookbooks",
+      "name": "Anthropic Claude Cookbooks",
+      "section": "sdks-and-apis",
+      "ecosystem": "claude",
+      "category": "repo",
+      "url": "https://github.com/anthropics/claude-cookbooks",
+      "description": "Official Anthropic Python notebooks and implementation guides covering the Claude API, Claude Agent SDK, extended thinking, tool use, evals, fine-tuning, cost optimization, and custom agent skills.",
+      "tags": [
+        "claude",
+        "anthropic",
+        "cookbook",
+        "notebooks",
+        "examples"
+      ],
+      "added_date": "2026-12-24",
+      "updated_date": "2026-12-24",
+      "status": "active"
+    },
+    {
+      "id": "openai-cookbook",
+      "name": "OpenAI Cookbook",
+      "section": "sdks-and-apis",
+      "ecosystem": "openai",
+      "category": "repo",
+      "url": "https://github.com/openai/openai-cookbook",
+      "description": "Official OpenAI repository powering cookbook.openai.com, providing Python notebooks, articles, and reference recipes for the OpenAI API, Agents API, realtime evals, and custom skills.",
+      "tags": [
+        "openai",
+        "cookbook",
+        "notebooks",
+        "examples",
+        "agents"
+      ],
+      "added_date": "2026-12-24",
+      "updated_date": "2026-12-24",
+      "status": "active"
+    },
+    {
+      "id": "uzu-inference",
+      "name": "uzu",
+      "section": "local-models",
+      "ecosystem": "open-source",
+      "category": "engine",
+      "url": "https://github.com/trymirai/uzu",
+      "description": "MIT-licensed Rust and Swift local AI model inference engine (crates + Package.swift) targeting Apple Silicon with Mirai quantization checkpoints and published throughput and memory benchmarks.",
+      "tags": [
+        "local-inference",
+        "apple-silicon",
+        "rust",
+        "swift",
+        "quantization"
+      ],
+      "added_date": "2026-12-24",
+      "updated_date": "2026-12-24",
+      "status": "active"
+    },
+    {
+      "id": "xinference",
+      "name": "Xinference",
+      "section": "local-models",
+      "ecosystem": "open-source",
+      "category": "engine",
+      "url": "https://github.com/xorbitsai/inference",
+      "description": "Open-source distributed inference platform serving 400+ built-in LLM, vision, embedding, reranking, audio, image, and video models on local or cluster hardware via Web UI, OpenAI-compatible APIs, Python SDK, and CLI.",
+      "tags": [
+        "inference",
+        "distributed",
+        "local-llm",
+        "openai-compatible",
+        "multimodal"
+      ],
+      "added_date": "2026-12-24",
+      "updated_date": "2026-12-24",
+      "status": "active"
+    },
+    {
+      "id": "evalscope",
+      "name": "EvalScope",
+      "section": "evals-and-observability",
+      "ecosystem": "open-source",
+      "category": "framework",
+      "url": "https://github.com/modelscope/evalscope",
+      "description": "Python evaluation and load-testing framework from ModelScope supporting LLMs, multimodal models, agents, embeddings, rerankers, and image generators with benchmarks, stress testing, and a visualization WebUI.",
+      "tags": [
+        "evals",
+        "benchmarks",
+        "load-testing",
+        "python",
+        "agents"
+      ],
+      "added_date": "2026-12-24",
+      "updated_date": "2026-12-24",
+      "status": "active"
+    },
+    {
+      "id": "multica",
+      "name": "Multica",
+      "section": "coding-agents",
+      "ecosystem": "cross-ecosystem",
+      "category": "framework",
+      "url": "https://github.com/multica-ai/multica",
+      "description": "Self-hostable, source-available team workspace and daemon connecting coding agents such as Claude Code, Codex, and Antigravity to a shared issue board for background checks and collaborative diff review.",
+      "tags": [
+        "coding-agents",
+        "workspace",
+        "orchestration",
+        "self-hosted",
+        "collaboration"
+      ],
+      "added_date": "2026-12-24",
+      "updated_date": "2026-12-24",
+      "status": "active"
+    },
+    {
+      "id": "tencentdb-agent-memory",
+      "name": "TencentDB Agent Memory",
+      "section": "rag-and-knowledge",
+      "ecosystem": "cross-ecosystem",
+      "category": "framework",
+      "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
+      "description": "Self-hostable multi-agent shared memory stack (MemoryCore, MemoryKnowledge, MemoryProxy, MemoryPanel UI) enabling agents like Claude Code, OpenClaw, and Hermes to persist and share cross-session memory.",
+      "tags": [
+        "memory",
+        "multi-agent",
+        "self-hosted",
+        "proxy",
+        "persistence"
+      ],
+      "added_date": "2026-12-24",
+      "updated_date": "2026-12-24",
+      "status": "active"
+    }
   ]
 }

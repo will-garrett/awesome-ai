@@ -3,6 +3,12 @@
 Dates in this file match `added_date` and `updated_date` values in `data/catalog.json`.
 The validator requires a `## YYYY-MM-DD` heading for every catalog date.
 
+## 2026-12-24
+
+### Added
+
+- 14 live-verified entries: Cloudflare Security Audit Skill in Skills & Plugins; Cloudflare Computer, Cloudflare Sandbox SDK, and Vercel just-bash in Harness Engineering; Cloudflare Code Mode MCP and Vercel MCP Handler in MCPs & Protocol Tools; Vercel Agent Browser in Agentic Tooling & Memory; Anthropic Claude Cookbooks and OpenAI Cookbook in SDKs & APIs; uzu and Xinference in Local Models & Inference; EvalScope in Evals & Observability; Multica in Coding Agents & AI IDEs; TencentDB Agent Memory in RAG & Knowledge.
+
 ## 2026-12-23
 
 ### Added
