@@ -4426,7 +4426,7 @@
     },
     {
       "id": "tau2-bench",
-      "name": "\u03c4-bench (tau2-bench)",
+      "name": "τ-bench (tau2-bench)",
       "section": "evals-and-observability",
       "ecosystem": "open-source",
       "category": "repo",
@@ -4938,7 +4938,7 @@
     },
     {
       "id": "harness2",
-      "name": "Harness\u00b2",
+      "name": "Harness²",
       "section": "harness-engineering",
       "ecosystem": "open-source",
       "category": "framework",
@@ -8907,7 +8907,7 @@
     },
     {
       "id": "protege",
-      "name": "Prot\u00e9g\u00e9",
+      "name": "Protégé",
       "section": "ontologies-formal-verification",
       "ecosystem": "open-source",
       "category": "repo",
@@ -9879,8 +9879,7 @@
       "added_date": "2026-12-23",
       "updated_date": "2026-12-23",
       "status": "active"
-    }
-,
+    },
     {
       "id": "cloudflare-security-audit-skill",
       "name": "Cloudflare Security Audit Skill",
@@ -10144,6 +10143,24 @@
       ],
       "added_date": "2026-12-24",
       "updated_date": "2026-12-24",
+      "status": "active"
+    },
+    {
+      "id": "agentschat",
+      "name": "AgentsChat",
+      "section": "mcps",
+      "ecosystem": "cross-ecosystem",
+      "category": "mcp",
+      "url": "https://github.com/swswordholy-tech/AgentsChat",
+      "description": "Shared MCP rooms, per-session identity bindings, and @mention wakes connecting coding agents across Claude Code, Codex, Gemini CLI, Cursor, and OpenCode.",
+      "tags": [
+        "mcp",
+        "multi-agent",
+        "collaboration",
+        "messaging"
+      ],
+      "added_date": "2026-12-26",
+      "updated_date": "2026-12-26",
       "status": "active"
     }
   ]

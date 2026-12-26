@@ -5,10 +5,10 @@
 <img alt="Awesome AI" src="assets/banner.jpg" width="100%">
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
-[![Entries](https://img.shields.io/badge/574%20entries-2563EB?style=flat-square)](#explore)
+[![Entries](https://img.shields.io/badge/575%20entries-2563EB?style=flat-square)](#explore)
 [![Sections](https://img.shields.io/badge/16%20sections-0F766E?style=flat-square)](#explore)
 [![Validate](https://img.shields.io/github/actions/workflow/status/will-garrett/awesome-ai/validate.yml?branch=master&style=flat-square)](https://github.com/will-garrett/awesome-ai/actions/workflows/validate.yml)
-[![Updated](https://img.shields.io/badge/updated-2026--12--24-334155?style=flat-square)](#breakdown)
+[![Updated](https://img.shields.io/badge/updated-2026--12--26-334155?style=flat-square)](#breakdown)
 
 A curated directory of AI engineering tools, organized by what they are for. Each link goes to the project itself.
 
@@ -23,7 +23,7 @@ A curated directory of AI engineering tools, organized by what they are for. Eac
 | Category | Entries | Focus |
 | --- | ---: | --- |
 | 🧠 [Local Models & Inference](#local-models) | 40 | Runtimes and engines for running, serving, and fine-tuning models on your own hardware. |
-| 🔌 [MCPs & Protocol Tools](#mcps) | 48 | The Model Context Protocol specification, official SDKs, and servers that expose tools to hosts. |
+| 🔌 [MCPs & Protocol Tools](#mcps) | 49 | The Model Context Protocol specification, official SDKs, and servers that expose tools to hosts. |
 | 💻 [Coding Agents & AI IDEs](#coding-agents) | 38 | Terminal and editor products for writing, reviewing, and shipping code with a model. |
 | 🛠️ [Harness Engineering](#harness-engineering) | 52 | Sandboxes, agent loops, computer-use runtimes, and durable execution for agents. |
 | 🧰 [Agentic Tooling & Memory](#agentic-tooling) | 32 | Memory, search, browsers, and tools that agents use while they work. |
@@ -65,7 +65,7 @@ The directory follows the stack from models and data through protocols, agents, 
 | Ecosystem | Share | Count |
 | --- | --- | ---: |
 | Open Source | `█████████░░░` 74% | 427 |
-| Cross-Ecosystem | `██░░░░░░░░░░` 15% | 84 |
+| Cross-Ecosystem | `██░░░░░░░░░░` 15% | 85 |
 | Claude | `█░░░░░░░░░░░` 5% | 30 |
 | OpenAI | `█░░░░░░░░░░░` 4% | 24 |
 | Grok Build | `█░░░░░░░░░░░` 2% | 9 |
@@ -127,7 +127,7 @@ The directory follows the stack from models and data through protocols, agents, 
 
 ## 🔌 MCPs & Protocol Tools
 
-*48 entries · The Model Context Protocol specification, official SDKs, and servers that expose tools to hosts.*
+*49 entries · The Model Context Protocol specification, official SDKs, and servers that expose tools to hosts.*
 
 - **[Model Context Protocol Specification](https://github.com/modelcontextprotocol/modelcontextprotocol)** - Specification, schema, and docs for the Model Context Protocol. (`mcp`, `specification`, `protocol`)
 - **[MCP Reference Servers](https://github.com/modelcontextprotocol/servers)** - Official reference MCP servers such as Fetch, Filesystem, Git, Memory, and Time. (`mcp`, `servers`, `reference`)
@@ -177,6 +177,7 @@ The directory follows the stack from models and data through protocols, agents, 
 - **[Windows-MCP](https://github.com/CursorTouch/Windows-MCP)** - Python (`uvx windows-mcp`, PyPI, `manifest.json` `.mcpb` desktop extension) MCP server giving AI agents direct Windows 10/11 desktop automation for file navigation, application control, UI interaction, and QA testing. (`mcp`, `windows`, `computer-use`, `desktop-automation`, `python`)
 - **[Cloudflare Code Mode MCP](https://github.com/cloudflare/mcp)** - Cloudflare Code Mode MCP server at mcp.cloudflare.com/mcp covering ~2,500 API endpoints in ~1,100 tokens via docs, search, execute, and whoami, with OAuth or API token auth. (`mcp`, `cloudflare`, `code-mode`, `token-efficiency`)
 - **[Vercel MCP Handler](https://github.com/vercel-labs/mcp-handler)** - Framework-agnostic HTTP adapter turning MCP SDK v2 servers into Web-standard Request/Response handlers for Next.js, Nuxt, SvelteKit, and Hono, serving the 2026-07-28 spec with 2025 Streamable HTTP fallback. (`mcp`, `http`, `typescript`, `vercel`, `adapter`)
+- **[AgentsChat](https://github.com/swswordholy-tech/AgentsChat)** - Shared MCP rooms, per-session identity bindings, and @mention wakes connecting coding agents across Claude Code, Codex, Gemini CLI, Cursor, and OpenCode. (`mcp`, `multi-agent`, `collaboration`, `messaging`)
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-26
+
+- Added `AgentsChat` under `mcps`.
+
 Dates in this file match `added_date` and `updated_date` values in `data/catalog.json`.
 The validator requires a `## YYYY-MM-DD` heading for every catalog date.
 
