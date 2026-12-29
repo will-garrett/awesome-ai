@@ -5,10 +5,10 @@
 <img alt="Awesome AI" src="assets/banner.jpg" width="100%">
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
-[![Entries](https://img.shields.io/badge/574%20entries-2563EB?style=flat-square)](#explore)
+[![Entries](https://img.shields.io/badge/579%20entries-2563EB?style=flat-square)](#explore)
 [![Sections](https://img.shields.io/badge/16%20sections-0F766E?style=flat-square)](#explore)
 [![Validate](https://img.shields.io/github/actions/workflow/status/will-garrett/awesome-ai/validate.yml?branch=master&style=flat-square)](https://github.com/will-garrett/awesome-ai/actions/workflows/validate.yml)
-[![Updated](https://img.shields.io/badge/updated-2026--12--24-334155?style=flat-square)](#breakdown)
+[![Updated](https://img.shields.io/badge/updated-2026--12--29-334155?style=flat-square)](#breakdown)
 
 A curated directory of AI engineering tools, organized by what they are for. Each link goes to the project itself.
 
@@ -23,21 +23,21 @@ A curated directory of AI engineering tools, organized by what they are for. Eac
 | Category | Entries | Focus |
 | --- | ---: | --- |
 | 🧠 [Local Models & Inference](#local-models) | 40 | Runtimes and engines for running, serving, and fine-tuning models on your own hardware. |
-| 🔌 [MCPs & Protocol Tools](#mcps) | 48 | The Model Context Protocol specification, official SDKs, and servers that expose tools to hosts. |
+| 🔌 [MCPs & Protocol Tools](#mcps) | 49 | The Model Context Protocol specification, official SDKs, and servers that expose tools to hosts. |
 | 💻 [Coding Agents & AI IDEs](#coding-agents) | 38 | Terminal and editor products for writing, reviewing, and shipping code with a model. |
-| 🛠️ [Harness Engineering](#harness-engineering) | 52 | Sandboxes, agent loops, computer-use runtimes, and durable execution for agents. |
+| 🛠️ [Harness Engineering](#harness-engineering) | 53 | Sandboxes, agent loops, computer-use runtimes, and durable execution for agents. |
 | 🧰 [Agentic Tooling & Memory](#agentic-tooling) | 32 | Memory, search, browsers, and tools that agents use while they work. |
 | 🧩 [Skills & Plugins](#skills-and-plugins) | 56 | Portable skills, plugin marketplaces, and project instruction files. |
 | 📦 [SDKs & APIs](#sdks-and-apis) | 44 | Client libraries, HTTP APIs, and gateways for calling models. |
-| 🕸️ [Agent Frameworks & Orchestration](#agent-frameworks) | 40 | Libraries for tools, handoffs, workflows, and multi-step orchestration. |
+| 🕸️ [Agent Frameworks & Orchestration](#agent-frameworks) | 41 | Libraries for tools, handoffs, workflows, and multi-step orchestration. |
 | 📚 [RAG, Vector DBs & Knowledge](#rag-and-knowledge) | 27 | Vector databases, retrieval pipelines, and document parsing for grounded answers. |
 | 🧮 [Ontologies & Formal Verification](#ontologies-formal-verification) | 24 | Ontology engines, semantic knowledge graphs, and theorem provers that give AI systems structured, checkable knowledge. |
-| 📈 [Evals & Observability](#evals-and-observability) | 35 | Tracing, evaluation, scoring, and memory for systems running in production. |
+| 📈 [Evals & Observability](#evals-and-observability) | 36 | Tracing, evaluation, scoring, and memory for systems running in production. |
 | 🏗️ [System Design & AI Architecture](#system-design-and-architecture) | 25 | Courses, primers, and infrastructure for designing and serving AI systems. |
 | 🎯 [Training, Fine-Tuning & Data](#training-and-fine-tuning) | 25 | Frameworks and recipes for pre-training, fine-tuning, and post-training models. |
 | 🗂️ [Training Data & Dataset Pipelines](#training-data-and-pipelines) | 25 | Curation, labeling, synthetic data, and pipelines that prepare training sets. |
 | 🎨 [Multimodal, Voice & Media](#multimodal-and-generative) | 31 | Speech, vision, image, video, music, and 3D generation models and tools. |
-| 💬 [AI Apps, Chat UIs & Workflows](#apps-and-workflows) | 32 | Chat interfaces, app builders, and workflow platforms for using models. |
+| 💬 [AI Apps, Chat UIs & Workflows](#apps-and-workflows) | 33 | Chat interfaces, app builders, and workflow platforms for using models. |
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
@@ -64,7 +64,7 @@ The directory follows the stack from models and data through protocols, agents, 
 
 | Ecosystem | Share | Count |
 | --- | --- | ---: |
-| Open Source | `█████████░░░` 74% | 427 |
+| Open Source | `█████████░░░` 75% | 432 |
 | Cross-Ecosystem | `██░░░░░░░░░░` 15% | 84 |
 | Claude | `█░░░░░░░░░░░` 5% | 30 |
 | OpenAI | `█░░░░░░░░░░░` 4% | 24 |
@@ -127,7 +127,7 @@ The directory follows the stack from models and data through protocols, agents, 
 
 ## 🔌 MCPs & Protocol Tools
 
-*48 entries · The Model Context Protocol specification, official SDKs, and servers that expose tools to hosts.*
+*49 entries · The Model Context Protocol specification, official SDKs, and servers that expose tools to hosts.*
 
 - **[Model Context Protocol Specification](https://github.com/modelcontextprotocol/modelcontextprotocol)** - Specification, schema, and docs for the Model Context Protocol. (`mcp`, `specification`, `protocol`)
 - **[MCP Reference Servers](https://github.com/modelcontextprotocol/servers)** - Official reference MCP servers such as Fetch, Filesystem, Git, Memory, and Time. (`mcp`, `servers`, `reference`)
@@ -177,6 +177,7 @@ The directory follows the stack from models and data through protocols, agents, 
 - **[Windows-MCP](https://github.com/CursorTouch/Windows-MCP)** - Python (`uvx windows-mcp`, PyPI, `manifest.json` `.mcpb` desktop extension) MCP server giving AI agents direct Windows 10/11 desktop automation for file navigation, application control, UI interaction, and QA testing. (`mcp`, `windows`, `computer-use`, `desktop-automation`, `python`)
 - **[Cloudflare Code Mode MCP](https://github.com/cloudflare/mcp)** - Cloudflare Code Mode MCP server at mcp.cloudflare.com/mcp covering ~2,500 API endpoints in ~1,100 tokens via docs, search, execute, and whoami, with OAuth or API token auth. (`mcp`, `cloudflare`, `code-mode`, `token-efficiency`)
 - **[Vercel MCP Handler](https://github.com/vercel-labs/mcp-handler)** - Framework-agnostic HTTP adapter turning MCP SDK v2 servers into Web-standard Request/Response handlers for Next.js, Nuxt, SvelteKit, and Hono, serving the 2026-07-28 spec with 2025 Streamable HTTP fallback. (`mcp`, `http`, `typescript`, `vercel`, `adapter`)
+- **[Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server)** - Official Firecrawl MCP server that gives MCP clients web search, page scraping to Markdown, site crawling and mapping, document parsing, and browser interaction. (`mcp`, `web-scraping`, `search`, `firecrawl`)
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
@@ -231,7 +232,7 @@ The directory follows the stack from models and data through protocols, agents, 
 
 ## 🛠️ Harness Engineering
 
-*52 entries · Sandboxes, agent loops, computer-use runtimes, and durable execution for agents.*
+*53 entries · Sandboxes, agent loops, computer-use runtimes, and durable execution for agents.*
 
 - **[E2B](https://github.com/e2b-dev/e2b)** - Open-source SDK and platform for spinning up secure, isolated sandboxes where AI agents run code and tools. (`sandbox`, `code-execution`, `firecracker`, `agents`)
 - **[Microsandbox](https://github.com/superradcompany/microsandbox)** - Local-first microVM runtime for running untrusted agent-generated code in lightweight, isolated sandboxes. (`sandbox`, `microvm`, `local-first`, `code-execution`)
@@ -285,6 +286,7 @@ The directory follows the stack from models and data through protocols, agents, 
 - **[Cloudflare Computer](https://github.com/cloudflare/computer)** - Virtual filesystem in a Cloudflare Durable Object (SQLite) exposing workspace.runtime across three backends: FUSE-mounted Linux Containers (computerd/capnweb), Dynamic Worker just-bash shell, and Codemode ESM. (`cloudflare`, `sandbox`, `durable-objects`, `filesystem`, `runtime`)
 - **[Cloudflare Sandbox SDK](https://github.com/cloudflare/sandbox-sdk)** - Cloudflare @cloudflare/sandbox SDK for running untrusted or generated code in per-session Linux sandboxes on Durable Objects and Containers, with streaming Files I/O and Worker-signed S3Mount buckets. (`cloudflare`, `sandbox`, `containers`, `sdk`, `isolation`)
 - **[Vercel just-bash](https://github.com/vercel-labs/just-bash)** - TypeScript simulated bash for AI agents with an in-memory virtual filesystem, Unix commands, isolated per-exec shell state, sqlite3 queries, and optional curl, Python, and JS/TS runtimes. (`bash`, `sandbox`, `virtual-filesystem`, `typescript`, `vercel`)
+- **[Agent Substrate](https://github.com/agent-substrate/substrate)** - Kubernetes runtime that runs untrusted agents in gVisor or microVM sandboxes and suspends idle ones, restoring them on demand so many mostly idle agents share fewer workers. (`sandbox`, `kubernetes`, `isolation`, `runtime`)
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
@@ -451,7 +453,7 @@ The directory follows the stack from models and data through protocols, agents, 
 
 ## 🕸️ Agent Frameworks & Orchestration
 
-*40 entries · Libraries for tools, handoffs, workflows, and multi-step orchestration.*
+*41 entries · Libraries for tools, handoffs, workflows, and multi-step orchestration.*
 
 - **[Claude Agent SDK (Python)](https://github.com/anthropics/claude-agent-sdk-python)** - Python SDK for building agents on the Claude Code agent loop, with custom tools, hooks, MCP, and sessions. (`anthropic`, `agent-sdk`, `python`)
 - **[Claude Agent SDK (TypeScript)](https://github.com/anthropics/claude-agent-sdk-typescript)** - TypeScript SDK for building agents with the Claude Code harness. (`anthropic`, `agent-sdk`, `typescript`)
@@ -462,7 +464,7 @@ The directory follows the stack from models and data through protocols, agents, 
 - **[PydanticAI](https://github.com/pydantic/pydantic-ai)** - Type-safe Python agent framework from the Pydantic team with structured outputs and tool calling. (`pydantic`, `agents`, `python`)
 - **[CrewAI](https://github.com/crewAIInc/crewAI)** - Framework for orchestrating role-playing autonomous agents that collaborate on tasks. (`crewai`, `multi-agent`)
 - **[Mastra](https://github.com/mastra-ai/mastra)** - TypeScript framework for agents, workflows, memory, and evals. (`mastra`, `typescript`, `agents`)
-- **[AutoGen](https://github.com/microsoft/autogen)** - Microsoft framework for programming multi-agent conversational applications. (`autogen`, `multi-agent`)
+- **[AutoGen](https://github.com/microsoft/autogen)** [deprecated] - Archived Microsoft framework for multi-agent conversational apps. The README says it is no longer maintained and points new users to Microsoft Agent Framework. (`autogen`, `multi-agent`, `deprecated`)
 - **[smolagents](https://github.com/huggingface/smolagents)** - Minimal Hugging Face library for agents that act by writing and executing Python code. (`smolagents`, `code-agents`)
 - **[Google Agent Development Kit](https://github.com/google/adk-python)** - Google's code-first Python toolkit for building, evaluating, and deploying agents. (`google`, `adk`, `agents`)
 - **[Strands Agents](https://github.com/strands-agents/harness-sdk)** - Open-source SDK for production AI agents in Python and TypeScript, model- and cloud-agnostic. (`strands`, `agents`, `sdk`)
@@ -493,6 +495,7 @@ The directory follows the stack from models and data through protocols, agents, 
 - **[DBOS Transact (Python)](https://github.com/dbos-inc/dbos-transact-py)** - Lightweight durable-execution library that makes Python programs and agent workflows crash-proof using Postgres-backed checkpoints. (`durable-execution`, `python`, `postgres`, `library`)
 - **[Ruflo](https://github.com/ruvnet/ruflo)** - Multi-agent harness and orchestration runtime for deploying collaborative agent swarms and coordinating autonomous workflows. (`multi-agent`, `swarms`, `orchestration`, `harness`)
 - **[SoduWork](https://github.com/mdiri-ai/SoduWork)** - Self-hosted, multi-harness, multi-agent engine built for engineering teams running collaborative AI agents. (`multi-agent`, `self-hosted`, `teams`, `orchestration`)
+- **[EvoAgentX](https://github.com/ANative-Lab/EvoAgentX)** - Python framework that builds multi-agent workflows from a goal, scores them with built-in evaluators, and iteratively optimizes prompts and workflow structure. (`multi-agent`, `workflows`, `optimization`, `evaluation`)
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
@@ -569,7 +572,7 @@ The directory follows the stack from models and data through protocols, agents, 
 
 ## 📈 Evals & Observability
 
-*35 entries · Tracing, evaluation, scoring, and memory for systems running in production.*
+*36 entries · Tracing, evaluation, scoring, and memory for systems running in production.*
 
 - **[Promptfoo](https://github.com/promptfoo/promptfoo)** - CLI and library for testing and red-teaming LLM prompts, agents, and RAG pipelines. (`evals`, `red-teaming`)
 - **[Langfuse](https://github.com/langfuse/langfuse)** - Open-source LLM engineering platform for tracing, evals, prompt management, and metrics. (`observability`, `tracing`, `evals`)
@@ -606,6 +609,7 @@ The directory follows the stack from models and data through protocols, agents, 
 - **[PurpleLlama](https://github.com/meta-llama/PurpleLlama)** - Meta's set of LLM security tools, including Llama Guard safety classifiers, Prompt Guard injection detection, and CyberSecEval. (`guardrails`, `prompt-injection`, `security`, `red-teaming`)
 - **[OpenAI Guardrails (Python)](https://github.com/openai/openai-guardrails-python)** - Official Python 3.11+ package (`openai-guardrails`) wrapping the OpenAI Python client and integrating with the OpenAI Agents SDK to run configurable input/output safety, PII, and compliance checks. (`guardrails`, `safety`, `python`, `openai`, `agents-sdk`)
 - **[EvalScope](https://github.com/modelscope/evalscope)** - Python evaluation and load-testing framework from ModelScope supporting LLMs, multimodal models, agents, embeddings, rerankers, and image generators with benchmarks, stress testing, and a visualization WebUI. (`evals`, `benchmarks`, `load-testing`, `python`, `agents`)
+- **[LangSmith SDK (Python)](https://github.com/langchain-ai/langsmith-python)** - Python client for LangSmith that traces LLM and agent calls with decorators and provider wrappers, and runs datasets and evaluations against the platform. (`tracing`, `observability`, `evals`, `langsmith`)
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
@@ -755,7 +759,7 @@ The directory follows the stack from models and data through protocols, agents, 
 
 ## 💬 AI Apps, Chat UIs & Workflows
 
-*32 entries · Chat interfaces, app builders, and workflow platforms for using models.*
+*33 entries · Chat interfaces, app builders, and workflow platforms for using models.*
 
 - **[Open WebUI](https://github.com/open-webui/open-webui)** - Self-hosted, extensible AI interface that runs offline and connects to Ollama, OpenAI-compatible APIs, and ACP agents. (`ui`, `self-hosted`, `ollama`, `chat`)
 - **[Dify](https://github.com/langgenius/dify)** - Open-source visual platform for building agentic workflows and RAG pipelines, publishable as web apps or APIs. (`workflow`, `rag`, `visual-builder`, `low-code`)
@@ -789,5 +793,6 @@ The directory follows the stack from models and data through protocols, agents, 
 - **[screenshot-to-code](https://github.com/abi/screenshot-to-code)** - AI tool that converts screenshots, mockups, and designs into clean HTML, Tailwind, React, or Vue code. (`app-builder`, `screenshot-to-code`, `ui-generation`)
 - **[Anthropic OSS Scanner](https://github.com/anthropics/oss-scanner)** - Enrollment repo (`projects/<name>`) and tools (`validate.py`, `check`, `check_build.py`, `check_qemu.py`) for Anthropic's OSS Scanner, which builds enrolled projects in isolated VMs, scans offline, and emails model-generated reports with reproducers and proposed patches. (`security`, `vulnerability-scanning`, `open-source`, `anthropic`)
 - **[Next AI Draw.io](https://github.com/DayuanJiang/next-ai-draw-io)** - Next.js web app, Electron desktop app (`electron/`), and MCP server (`packages/`, `gemini-extension.json`) for creating and iteratively editing draw.io diagrams via AI chat with versioned diffs and `.drawio`/`.png`/`.svg` export. (`diagrams`, `draw-io`, `mcp`, `nextjs`, `electron`)
+- **[CopilotKit](https://github.com/CopilotKit/CopilotKit)** - Frontend framework for embedding agents in apps, with chat UI, generative UI, shared agent state, and human-in-the-loop flows for React, Angular, and other frontends. (`generative-ui`, `agents`, `frontend`, `ag-ui`)
 
 <p align="right"><a href="#top">↑ Back to top</a></p>

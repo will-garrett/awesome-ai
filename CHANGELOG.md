@@ -3,6 +3,16 @@
 Dates in this file match `added_date` and `updated_date` values in `data/catalog.json`.
 The validator requires a `## YYYY-MM-DD` heading for every catalog date.
 
+## 2026-12-29
+
+### Added
+
+- 5 entries found through Shubhamsaboo/awesome-llm-apps: Firecrawl MCP Server in MCPs & Protocol Tools; Agent Substrate in Harness Engineering; EvoAgentX in Agent Frameworks & Orchestration; LangSmith SDK (Python) in Evals & Observability; CopilotKit in AI Apps, Chat UIs & Workflows.
+
+### Changed
+
+- Marked AutoGen deprecated: microsoft/autogen is archived and no longer maintained, and its README points new users to Microsoft Agent Framework.
+
 ## 2026-12-24
 
 ### Added
