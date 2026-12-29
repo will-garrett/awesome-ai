@@ -3,6 +3,12 @@
 Dates in this file match `added_date` and `updated_date` values in `data/catalog.json`.
 The validator requires a `## YYYY-MM-DD` heading for every catalog date.
 
+## 2026-12-29
+
+### Added
+
+- 13 live-verified entries: Inferrax in Local Models & Inference; PostHog tastelab in MCPs & Protocol Tools; n8n Werk in Coding Agents & AI IDEs; OpenAI jillclimb in Harness Engineering; FlashCUA in Agentic Tooling & Memory; NVIDIA nanolize in Skills & Plugins; Claude Resumable Messages and OpenAI Code Review Agent in SDKs & APIs; Luxir in RAG, Vector DBs & Knowledge; Anthropic Rattle in Ontologies & Formal Verification; Hugging Face SmolSwarm in Training, Fine-Tuning & Data; Webxtract in Training Data & Dataset Pipelines; MAGI-2 in Multimodal, Voice & Media.
+
 ## 2026-12-24
 
 ### Added
