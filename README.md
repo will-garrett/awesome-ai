@@ -5,10 +5,10 @@
 <img alt="Awesome AI" src="assets/banner.jpg" width="100%">
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
-[![Entries](https://img.shields.io/badge/579%20entries-2563EB?style=flat-square)](#explore)
+[![Entries](https://img.shields.io/badge/580%20entries-2563EB?style=flat-square)](#explore)
 [![Sections](https://img.shields.io/badge/16%20sections-0F766E?style=flat-square)](#explore)
 [![Validate](https://img.shields.io/github/actions/workflow/status/will-garrett/awesome-ai/validate.yml?branch=master&style=flat-square)](https://github.com/will-garrett/awesome-ai/actions/workflows/validate.yml)
-[![Updated](https://img.shields.io/badge/updated-2026--12--29-334155?style=flat-square)](#breakdown)
+[![Updated](https://img.shields.io/badge/updated-2026--12--30-334155?style=flat-square)](#breakdown)
 
 A curated directory of AI engineering tools, organized by what they are for. Each link goes to the project itself.
 
@@ -23,7 +23,7 @@ A curated directory of AI engineering tools, organized by what they are for. Eac
 | Category | Entries | Focus |
 | --- | ---: | --- |
 | 🧠 [Local Models & Inference](#local-models) | 40 | Runtimes and engines for running, serving, and fine-tuning models on your own hardware. |
-| 🔌 [MCPs & Protocol Tools](#mcps) | 49 | The Model Context Protocol specification, official SDKs, and servers that expose tools to hosts. |
+| 🔌 [MCPs & Protocol Tools](#mcps) | 50 | The Model Context Protocol specification, official SDKs, and servers that expose tools to hosts. |
 | 💻 [Coding Agents & AI IDEs](#coding-agents) | 38 | Terminal and editor products for writing, reviewing, and shipping code with a model. |
 | 🛠️ [Harness Engineering](#harness-engineering) | 53 | Sandboxes, agent loops, computer-use runtimes, and durable execution for agents. |
 | 🧰 [Agentic Tooling & Memory](#agentic-tooling) | 32 | Memory, search, browsers, and tools that agents use while they work. |
@@ -64,8 +64,8 @@ The directory follows the stack from models and data through protocols, agents, 
 
 | Ecosystem | Share | Count |
 | --- | --- | ---: |
-| Open Source | `█████████░░░` 75% | 432 |
-| Cross-Ecosystem | `██░░░░░░░░░░` 15% | 84 |
+| Open Source | `█████████░░░` 74% | 432 |
+| Cross-Ecosystem | `██░░░░░░░░░░` 15% | 85 |
 | Claude | `█░░░░░░░░░░░` 5% | 30 |
 | OpenAI | `█░░░░░░░░░░░` 4% | 24 |
 | Grok Build | `█░░░░░░░░░░░` 2% | 9 |
@@ -127,7 +127,7 @@ The directory follows the stack from models and data through protocols, agents, 
 
 ## 🔌 MCPs & Protocol Tools
 
-*49 entries · The Model Context Protocol specification, official SDKs, and servers that expose tools to hosts.*
+*50 entries · The Model Context Protocol specification, official SDKs, and servers that expose tools to hosts.*
 
 - **[Model Context Protocol Specification](https://github.com/modelcontextprotocol/modelcontextprotocol)** - Specification, schema, and docs for the Model Context Protocol. (`mcp`, `specification`, `protocol`)
 - **[MCP Reference Servers](https://github.com/modelcontextprotocol/servers)** - Official reference MCP servers such as Fetch, Filesystem, Git, Memory, and Time. (`mcp`, `servers`, `reference`)
@@ -178,6 +178,7 @@ The directory follows the stack from models and data through protocols, agents, 
 - **[Cloudflare Code Mode MCP](https://github.com/cloudflare/mcp)** - Cloudflare Code Mode MCP server at mcp.cloudflare.com/mcp covering ~2,500 API endpoints in ~1,100 tokens via docs, search, execute, and whoami, with OAuth or API token auth. (`mcp`, `cloudflare`, `code-mode`, `token-efficiency`)
 - **[Vercel MCP Handler](https://github.com/vercel-labs/mcp-handler)** - Framework-agnostic HTTP adapter turning MCP SDK v2 servers into Web-standard Request/Response handlers for Next.js, Nuxt, SvelteKit, and Hono, serving the 2026-07-28 spec with 2025 Streamable HTTP fallback. (`mcp`, `http`, `typescript`, `vercel`, `adapter`)
 - **[Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server)** - Official Firecrawl MCP server that gives MCP clients web search, page scraping to Markdown, site crawling and mapping, document parsing, and browser interaction. (`mcp`, `web-scraping`, `search`, `firecrawl`)
+- **[Altworthy MCP](https://github.com/robertkeus/altworthy-mcp)** - Connect an MCP client to the hosted software directory to find alternatives to Big Tech apps and compare ownership, pricing and licenses using dated sources. (`mcp`, `software`, `research`, `altworthy`)
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 

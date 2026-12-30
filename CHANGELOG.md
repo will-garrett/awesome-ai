@@ -3,6 +3,12 @@
 Dates in this file match `added_date` and `updated_date` values in `data/catalog.json`.
 The validator requires a `## YYYY-MM-DD` heading for every catalog date.
 
+## 2026-12-30
+
+### Added
+
+- Altworthy MCP in MCPs & Protocol Tools for comparing software ownership, pricing and licenses.
+
 ## 2026-12-29
 
 ### Added

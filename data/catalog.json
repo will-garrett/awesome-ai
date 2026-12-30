@@ -10219,6 +10219,24 @@
       "status": "active"
     },
     {
+      "id": "altworthy-mcp",
+      "name": "Altworthy MCP",
+      "section": "mcps",
+      "ecosystem": "cross-ecosystem",
+      "category": "mcp",
+      "url": "https://github.com/robertkeus/altworthy-mcp",
+      "description": "Connect an MCP client to the hosted software directory to find alternatives to Big Tech apps and compare ownership, pricing and licenses using dated sources.",
+      "tags": [
+        "mcp",
+        "software",
+        "research",
+        "altworthy"
+      ],
+      "added_date": "2026-12-30",
+      "updated_date": "2026-12-30",
+      "status": "active"
+    },
+    {
       "id": "langsmith-python",
       "name": "LangSmith SDK (Python)",
       "section": "evals-and-observability",
