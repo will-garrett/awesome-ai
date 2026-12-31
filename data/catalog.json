@@ -10235,6 +10235,125 @@
       "added_date": "2026-12-29",
       "updated_date": "2026-12-29",
       "status": "active"
+    },
+    {
+      "id": "alma",
+      "name": "Alma",
+      "section": "harness-engineering",
+      "ecosystem": "cross-ecosystem",
+      "category": "repo",
+      "url": "https://github.com/yetone/alma",
+      "description": "Go/MyGo desktop app plus iOS and Android clients for herdr: Claude Code, Codex, and pi sessions show as chats, and Alma runs its own agent with skills, MCP, a sidebar browser, and local memory. Caution: browser skill can pipe pinchtab.com/install.sh to bash.",
+      "tags": [
+        "herdr",
+        "coding-agents",
+        "desktop",
+        "mobile",
+        "mcp",
+        "skills"
+      ],
+      "added_date": "2026-12-31",
+      "updated_date": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "id": "omega",
+      "name": "Omega",
+      "section": "agent-frameworks",
+      "ecosystem": "open-source",
+      "category": "framework",
+      "url": "https://github.com/future-agi/omega",
+      "description": "TypeScript packages for durable agent teams, with CLI/TUI, Studio, memory, societies, and a stdlib Python client for omega serve. Caution: Debian docs use sudo apt-get -y for venv tools; install.sh stays in ~/.local without sudo.",
+      "tags": [
+        "agent-framework",
+        "typescript",
+        "python",
+        "cli",
+        "memory",
+        "orchestration"
+      ],
+      "added_date": "2026-12-31",
+      "updated_date": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "id": "sakanacode",
+      "name": "Sakana Code",
+      "section": "coding-agents",
+      "ecosystem": "open-source",
+      "category": "cli",
+      "url": "https://github.com/SakanaAI/SakanaCode",
+      "description": "Experimental Sakana AI coding agent: sakanacode-core owns the loop, sandbox, and credentials; the sakana CLI is a TUI/headless frontend; Rust and Go SDKs build Wasm plugins.",
+      "tags": [
+        "coding-agents",
+        "cli",
+        "rust",
+        "sandbox",
+        "wasm",
+        "plugins"
+      ],
+      "added_date": "2026-12-31",
+      "updated_date": "2026-12-31",
+      "status": "beta"
+    },
+    {
+      "id": "officecli",
+      "name": "OfficeCLI",
+      "section": "agentic-tooling",
+      "ecosystem": "open-source",
+      "category": "cli",
+      "url": "https://github.com/iOfficeAI/OfficeCLI",
+      "description": "C# single-file CLI that treats .docx, .xlsx, and .pptx as path-addressable documents: create, query, edit, dump/batch, and HTML/PNG preview, plus format SKILL.md files. Caution: those skills pipe d.officecli.ai/install.sh to bash.",
+      "tags": [
+        "cli",
+        "office",
+        "docx",
+        "xlsx",
+        "pptx",
+        "skills"
+      ],
+      "added_date": "2026-12-31",
+      "updated_date": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "id": "chicane",
+      "name": "Chicane",
+      "section": "evals-and-observability",
+      "ecosystem": "open-source",
+      "category": "repo",
+      "url": "https://github.com/manifold-security/chicane",
+      "description": "Standalone Go proxy, Envoy ext_proc, and Helm chart that pass normal requests through and answer decoy paths with watermarked fake secrets and shadowed writes, with observe/shadow modes and WAF intel export.",
+      "tags": [
+        "security",
+        "deception",
+        "reverse-proxy",
+        "canary",
+        "waf"
+      ],
+      "added_date": "2026-12-31",
+      "updated_date": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "id": "openhuman",
+      "name": "OpenHuman",
+      "section": "harness-engineering",
+      "ecosystem": "open-source",
+      "category": "repo",
+      "url": "https://github.com/tinyhumansai/openhuman",
+      "description": "GPL-3.0 early-beta harness: openhuman-core/embed Rust crates, JSON-RPC CLI and TUI, and a Tauri desktop app with memory, MCP, skills, and browser/desktop tools.",
+      "tags": [
+        "harness",
+        "rust",
+        "desktop",
+        "cli",
+        "mcp",
+        "tauri"
+      ],
+      "added_date": "2026-12-31",
+      "updated_date": "2026-12-31",
+      "status": "beta"
     }
   ]
 }
