@@ -1392,14 +1392,15 @@
       "ecosystem": "open-source",
       "category": "framework",
       "url": "https://github.com/microsoft/autogen",
-      "description": "Microsoft framework for programming multi-agent conversational applications.",
+      "description": "Archived Microsoft framework for multi-agent conversational apps. The README says it is no longer maintained and points new users to Microsoft Agent Framework.",
       "tags": [
         "autogen",
-        "multi-agent"
+        "multi-agent",
+        "deprecated"
       ],
       "added_date": "2026-12-18",
-      "updated_date": "2026-12-18",
-      "status": "active"
+      "updated_date": "2026-12-29",
+      "status": "deprecated"
     },
     {
       "id": "smolagents",
@@ -9879,8 +9880,7 @@
       "added_date": "2026-12-23",
       "updated_date": "2026-12-23",
       "status": "active"
-    }
-,
+    },
     {
       "id": "cloudflare-security-audit-skill",
       "name": "Cloudflare Security Audit Skill",
@@ -10144,6 +10144,96 @@
       ],
       "added_date": "2026-12-24",
       "updated_date": "2026-12-24",
+      "status": "active"
+    },
+    {
+      "id": "copilotkit",
+      "name": "CopilotKit",
+      "section": "apps-and-workflows",
+      "ecosystem": "open-source",
+      "category": "framework",
+      "url": "https://github.com/CopilotKit/CopilotKit",
+      "description": "Frontend framework for embedding agents in apps, with chat UI, generative UI, shared agent state, and human-in-the-loop flows for React, Angular, and other frontends.",
+      "tags": [
+        "generative-ui",
+        "agents",
+        "frontend",
+        "ag-ui"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
+      "status": "active"
+    },
+    {
+      "id": "agent-substrate",
+      "name": "Agent Substrate",
+      "section": "harness-engineering",
+      "ecosystem": "open-source",
+      "category": "engine",
+      "url": "https://github.com/agent-substrate/substrate",
+      "description": "Kubernetes runtime that runs untrusted agents in gVisor or microVM sandboxes and suspends idle ones, restoring them on demand so many mostly idle agents share fewer workers.",
+      "tags": [
+        "sandbox",
+        "kubernetes",
+        "isolation",
+        "runtime"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
+      "status": "active"
+    },
+    {
+      "id": "evoagentx",
+      "name": "EvoAgentX",
+      "section": "agent-frameworks",
+      "ecosystem": "open-source",
+      "category": "framework",
+      "url": "https://github.com/ANative-Lab/EvoAgentX",
+      "description": "Python framework that builds multi-agent workflows from a goal, scores them with built-in evaluators, and iteratively optimizes prompts and workflow structure.",
+      "tags": [
+        "multi-agent",
+        "workflows",
+        "optimization",
+        "evaluation"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
+      "status": "active"
+    },
+    {
+      "id": "firecrawl-mcp-server",
+      "name": "Firecrawl MCP Server",
+      "section": "mcps",
+      "ecosystem": "open-source",
+      "category": "mcp",
+      "url": "https://github.com/firecrawl/firecrawl-mcp-server",
+      "description": "Official Firecrawl MCP server that gives MCP clients web search, page scraping to Markdown, site crawling and mapping, document parsing, and browser interaction.",
+      "tags": [
+        "mcp",
+        "web-scraping",
+        "search",
+        "firecrawl"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
+      "status": "active"
+    },
+    {
+      "id": "langsmith-python",
+      "name": "LangSmith SDK (Python)",
+      "section": "evals-and-observability",
+      "ecosystem": "open-source",
+      "category": "sdk",
+      "url": "https://github.com/langchain-ai/langsmith-python",
+      "description": "Python client for LangSmith that traces LLM and agent calls with decorators and provider wrappers, and runs datasets and evaluations against the platform.",
+      "tags": [
+        "tracing",
+        "observability",
+        "evals",
+        "langsmith"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
       "status": "active"
     },
     {

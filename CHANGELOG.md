@@ -7,7 +7,12 @@ The validator requires a `## YYYY-MM-DD` heading for every catalog date.
 
 ### Added
 
+- 5 entries found through Shubhamsaboo/awesome-llm-apps: Firecrawl MCP Server in MCPs & Protocol Tools; Agent Substrate in Harness Engineering; EvoAgentX in Agent Frameworks & Orchestration; LangSmith SDK (Python) in Evals & Observability; CopilotKit in AI Apps, Chat UIs & Workflows.
 - 13 live-verified entries: Inferrax in Local Models & Inference; PostHog tastelab in MCPs & Protocol Tools; n8n Werk in Coding Agents & AI IDEs; OpenAI jillclimb in Harness Engineering; FlashCUA in Agentic Tooling & Memory; NVIDIA nanolize in Skills & Plugins; Claude Resumable Messages and OpenAI Code Review Agent in SDKs & APIs; Luxir in RAG, Vector DBs & Knowledge; Anthropic Rattle in Ontologies & Formal Verification; Hugging Face SmolSwarm in Training, Fine-Tuning & Data; Webxtract in Training Data & Dataset Pipelines; MAGI-2 in Multimodal, Voice & Media.
+
+### Changed
+
+- Marked AutoGen deprecated: microsoft/autogen is archived and no longer maintained, and its README points new users to Microsoft Agent Framework.
 
 ## 2026-12-24
 
