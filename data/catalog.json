@@ -10263,7 +10263,7 @@
       "ecosystem": "open-source",
       "category": "framework",
       "url": "https://github.com/future-agi/omega",
-      "description": "TypeScript packages for durable agent teams, with CLI/TUI, Studio, memory, societies, and a stdlib Python client for omega serve. Caution: Debian docs use sudo apt-get -y for venv tools; install.sh stays in ~/.local without sudo.",
+      "description": "TypeScript framework for durable agent teams with CLI/TUI, Studio, memory, and a Python client. Caution: Optional installer pipes a GitHub script to sh; Debian docs use sudo apt for dependencies.",
       "tags": [
         "agent-framework",
         "typescript",
@@ -10273,7 +10273,7 @@
         "orchestration"
       ],
       "added_date": "2026-12-31",
-      "updated_date": "2026-12-31",
+      "updated_date": "2027-01-01",
       "status": "active"
     },
     {
@@ -10283,7 +10283,7 @@
       "ecosystem": "open-source",
       "category": "cli",
       "url": "https://github.com/SakanaAI/SakanaCode",
-      "description": "Experimental Sakana AI coding agent: sakanacode-core owns the loop, sandbox, and credentials; the sakana CLI is a TUI/headless frontend; Rust and Go SDKs build Wasm plugins.",
+      "description": "Experimental Sakana AI coding agent: a Rust core owns the loop, sandbox, and credentials; the sakana CLI runs as a TUI or headless; Rust and Go SDKs build Wasm plugins. Caution: CLI installer pipes dl.code.sakana.ai script to sh.",
       "tags": [
         "coding-agents",
         "cli",
@@ -10293,7 +10293,7 @@
         "plugins"
       ],
       "added_date": "2026-12-31",
-      "updated_date": "2026-12-31",
+      "updated_date": "2027-01-01",
       "status": "beta"
     },
     {
@@ -10342,7 +10342,7 @@
       "ecosystem": "open-source",
       "category": "repo",
       "url": "https://github.com/tinyhumansai/openhuman",
-      "description": "GPL-3.0 early-beta harness: openhuman-core/embed Rust crates, JSON-RPC CLI and TUI, and a Tauri desktop app with memory, MCP, skills, and browser/desktop tools.",
+      "description": "GPL-3.0 early-beta harness with Rust crates, CLI, TUI, and a Tauri desktop app with memory, MCP, skills, and browser/desktop tools. Caution: Install scripts pipe downloaded code to bash or PowerShell.",
       "tags": [
         "harness",
         "rust",
@@ -10352,7 +10352,251 @@
         "tauri"
       ],
       "added_date": "2026-12-31",
-      "updated_date": "2026-12-31",
+      "updated_date": "2027-01-01",
+      "status": "beta"
+    },
+    {
+      "id": "inferrax",
+      "name": "Inferrax",
+      "section": "local-models",
+      "ecosystem": "open-source",
+      "category": "engine",
+      "url": "https://github.com/erfanzar/inferrax",
+      "description": "Native Rust and Metal inference for Apple Silicon that memory-maps MLX SafeTensors or its own .rax checkpoints, stores prefix KV caches on SSD, and serves OpenAI- and Anthropic-compatible streaming APIs.",
+      "tags": [
+        "rust",
+        "metal",
+        "apple-silicon",
+        "inference",
+        "moe"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
+      "status": "active"
+    },
+    {
+      "id": "openai-jillclimb",
+      "name": "OpenAI jillclimb",
+      "section": "harness-engineering",
+      "ecosystem": "openai",
+      "category": "engine",
+      "url": "https://github.com/openai/jillclimb",
+      "description": "Experimental embeddable Rust interpreters for untrusted JavaScript and WebAssembly. The host controls I/O, clocks, and randomness, sets fuel and memory budgets, and can save versioned execution snapshots.",
+      "tags": [
+        "sandbox",
+        "javascript",
+        "webassembly",
+        "rust",
+        "openai"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
+      "status": "beta"
+    },
+    {
+      "id": "webxtract",
+      "name": "Webxtract",
+      "section": "training-data-and-pipelines",
+      "ecosystem": "open-source",
+      "category": "sdk",
+      "url": "https://github.com/taehnkim/webxtract",
+      "description": "Dependency-free JavaScript library that extracts article text, Markdown, authors, and publication dates from supplied HTML locally, without fetching pages or running their scripts.",
+      "tags": [
+        "extraction",
+        "html",
+        "markdown",
+        "javascript",
+        "datasets"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
+      "status": "beta"
+    },
+    {
+      "id": "n8n-werk",
+      "name": "n8n Werk",
+      "section": "coding-agents",
+      "ecosystem": "cross-ecosystem",
+      "category": "repo",
+      "url": "https://github.com/n8n-io/werk",
+      "description": "Desktop and CLI agent workspace from n8n Labs with a multi-provider harness, Git worktrees, triggered bots, MCP, and in-thread prototypes. Caution: Linux installer pipes a downloaded script to sh and uses sudo for AppArmor.",
+      "tags": [
+        "coding-agents",
+        "desktop",
+        "worktrees",
+        "mcp",
+        "n8n"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
+      "status": "beta"
+    },
+    {
+      "id": "luxir",
+      "name": "Luxir",
+      "section": "rag-and-knowledge",
+      "ecosystem": "open-source",
+      "category": "engine",
+      "url": "https://github.com/luxir-search/luxir",
+      "description": "Native C++ search engine that combines full-text queries, vector similarity, filters, facets, and rank fusion in a single request tree, exposed through HTTP/JSON and streaming gRPC.",
+      "tags": [
+        "hybrid-search",
+        "vector-search",
+        "cpp",
+        "grpc",
+        "retrieval"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
+      "status": "beta"
+    },
+    {
+      "id": "posthog-tastelab",
+      "name": "PostHog tastelab",
+      "section": "mcps",
+      "ecosystem": "cross-ecosystem",
+      "category": "mcp",
+      "url": "https://github.com/PostHog/tastelab",
+      "description": "Local Rust MCP server where a coding agent shows UI sketches and copy options on a loopback page and gets the user's edits back. Caution: quick install pipes the GitHub install.sh to sh; Cargo installs from source.",
+      "tags": [
+        "mcp",
+        "rust",
+        "ui",
+        "design",
+        "human-in-the-loop"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
+      "status": "beta"
+    },
+    {
+      "id": "flashcua",
+      "name": "FlashCUA",
+      "section": "agentic-tooling",
+      "ecosystem": "open-source",
+      "category": "repo",
+      "url": "https://github.com/Pranjal2041/FlashCUA",
+      "description": "Carnegie Mellon system that turns screen and speech input into mouse and keyboard actions using open vision-language models, with clients for macOS, Windows, and Linux. Caution: kit bring-up script pipes astral.sh/uv/install.sh to sh.",
+      "tags": [
+        "computer-use",
+        "vision-language",
+        "open-models",
+        "desktop"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
+      "status": "active"
+    },
+    {
+      "id": "nvidia-nanolize",
+      "name": "NVIDIA nanolize",
+      "section": "skills-and-plugins",
+      "ecosystem": "cross-ecosystem",
+      "category": "skill",
+      "url": "https://github.com/NVlabs/nanolize",
+      "description": "NVIDIA skills and an MCP-enabled Python toolkit for writing compact code and simplifying existing repositories, plus a code-to-video skill and a multi-agent harness that builds and renders Blender scenes.",
+      "tags": [
+        "skills",
+        "nvidia",
+        "code-simplification",
+        "blender",
+        "mcp"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
+      "status": "active"
+    },
+    {
+      "id": "anthropic-rattle",
+      "name": "Anthropic Rattle",
+      "section": "ontologies-formal-verification",
+      "ecosystem": "claude",
+      "category": "repo",
+      "url": "https://github.com/anthropics/rattle",
+      "description": "Unmaintained research preview of a Rust-like language whose contracts are proved in the AnTT proof assistant and whose verified backends emit x86 Linux binaries; includes a formal x86 model in Lean.",
+      "tags": [
+        "formal-verification",
+        "compiler",
+        "lean",
+        "proof-assistant",
+        "anthropic"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
+      "status": "beta"
+    },
+    {
+      "id": "huggingface-smol-swarm",
+      "name": "Hugging Face SmolSwarm",
+      "section": "training-and-fine-tuning",
+      "ecosystem": "open-source",
+      "category": "repo",
+      "url": "https://github.com/huggingface/smol-swarm",
+      "description": "Training recipes that collect multi-agent demonstrations with Legion, filter them using task verifiers, self-distill the base model with TRL, and compare trained teams against independent and serial agents.",
+      "tags": [
+        "multi-agent",
+        "fine-tuning",
+        "distillation",
+        "huggingface",
+        "trl"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
+      "status": "active"
+    },
+    {
+      "id": "magi-2",
+      "name": "MAGI-2",
+      "section": "multimodal-and-generative",
+      "ecosystem": "open-source",
+      "category": "repo",
+      "url": "https://github.com/SandAI-org/MAGI-2",
+      "description": "PyTorch inference code for a 482B-parameter mixture-of-experts model that generates video and synchronized audio together from text, a first frame, or reference media; requires eight high-memory GPUs.",
+      "tags": [
+        "video-generation",
+        "audio-generation",
+        "pytorch",
+        "moe",
+        "diffusion"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
+      "status": "active"
+    },
+    {
+      "id": "claude-resumable-messages",
+      "name": "Claude Resumable Messages",
+      "section": "sdks-and-apis",
+      "ecosystem": "claude",
+      "category": "api",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/resumption",
+      "description": "Beta Messages API capability that returns a resumption token when a long assistant turn pauses at an output or time limit, allowing a later request to continue that same turn.",
+      "tags": [
+        "claude",
+        "messages-api",
+        "long-output",
+        "api"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
+      "status": "beta"
+    },
+    {
+      "id": "openai-code-review-agent",
+      "name": "OpenAI Code Review Agent",
+      "section": "sdks-and-apis",
+      "ecosystem": "openai",
+      "category": "api",
+      "url": "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review",
+      "description": "Customizable Agents API template that compares a pull request head with its merge base using read-only GitHub tools, and returns impact-ranked regression findings with references to code.",
+      "tags": [
+        "openai",
+        "agents-api",
+        "code-review",
+        "github"
+      ],
+      "added_date": "2026-12-29",
+      "updated_date": "2026-12-29",
       "status": "beta"
     }
   ]
