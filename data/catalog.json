@@ -10263,7 +10263,7 @@
       "ecosystem": "open-source",
       "category": "framework",
       "url": "https://github.com/future-agi/omega",
-      "description": "TypeScript packages for durable agent teams, with CLI/TUI, Studio, memory, societies, and a stdlib Python client for omega serve. Caution: Debian docs use sudo apt-get -y for venv tools; install.sh stays in ~/.local without sudo.",
+      "description": "TypeScript framework for durable agent teams with CLI/TUI, Studio, memory, and a Python client. Caution: Optional installer pipes a GitHub script to sh; Debian docs use sudo apt for dependencies.",
       "tags": [
         "agent-framework",
         "typescript",
@@ -10273,7 +10273,7 @@
         "orchestration"
       ],
       "added_date": "2026-12-31",
-      "updated_date": "2026-12-31",
+      "updated_date": "2027-01-01",
       "status": "active"
     },
     {
@@ -10283,7 +10283,7 @@
       "ecosystem": "open-source",
       "category": "cli",
       "url": "https://github.com/SakanaAI/SakanaCode",
-      "description": "Experimental Sakana AI coding agent: sakanacode-core owns the loop, sandbox, and credentials; the sakana CLI is a TUI/headless frontend; Rust and Go SDKs build Wasm plugins.",
+      "description": "Experimental Sakana AI coding agent: a Rust core owns the loop, sandbox, and credentials; the sakana CLI runs as a TUI or headless; Rust and Go SDKs build Wasm plugins. Caution: CLI installer pipes dl.code.sakana.ai script to sh.",
       "tags": [
         "coding-agents",
         "cli",
@@ -10293,7 +10293,7 @@
         "plugins"
       ],
       "added_date": "2026-12-31",
-      "updated_date": "2026-12-31",
+      "updated_date": "2027-01-01",
       "status": "beta"
     },
     {
@@ -10342,7 +10342,7 @@
       "ecosystem": "open-source",
       "category": "repo",
       "url": "https://github.com/tinyhumansai/openhuman",
-      "description": "GPL-3.0 early-beta harness: openhuman-core/embed Rust crates, JSON-RPC CLI and TUI, and a Tauri desktop app with memory, MCP, skills, and browser/desktop tools.",
+      "description": "GPL-3.0 early-beta harness with Rust crates, CLI, TUI, and a Tauri desktop app with memory, MCP, skills, and browser/desktop tools. Caution: Install scripts pipe downloaded code to bash or PowerShell.",
       "tags": [
         "harness",
         "rust",
@@ -10352,7 +10352,7 @@
         "tauri"
       ],
       "added_date": "2026-12-31",
-      "updated_date": "2026-12-31",
+      "updated_date": "2027-01-01",
       "status": "beta"
     },
     {
@@ -10419,7 +10419,7 @@
       "ecosystem": "cross-ecosystem",
       "category": "repo",
       "url": "https://github.com/n8n-io/werk",
-      "description": "Desktop and CLI agent workspace from n8n Labs with its own multi-provider harness, Git worktree threads, triggered bots, MCP connections, and in-thread diagrams and component-based prototypes.",
+      "description": "Desktop and CLI agent workspace from n8n Labs with a multi-provider harness, Git worktrees, triggered bots, MCP, and in-thread prototypes. Caution: Linux installer pipes a downloaded script to sh and uses sudo for AppArmor.",
       "tags": [
         "coding-agents",
         "desktop",
@@ -10457,7 +10457,7 @@
       "ecosystem": "cross-ecosystem",
       "category": "mcp",
       "url": "https://github.com/PostHog/tastelab",
-      "description": "Local Rust MCP server through which a coding agent presents UI sketches and copy alternatives in a loopback browser page, then receives the user's choice, edits, comments, or drawing.",
+      "description": "Local Rust MCP server where a coding agent shows UI sketches and copy options on a loopback page and gets the user's edits back. Caution: quick install pipes the GitHub install.sh to sh; Cargo installs from source.",
       "tags": [
         "mcp",
         "rust",
@@ -10476,7 +10476,7 @@
       "ecosystem": "open-source",
       "category": "repo",
       "url": "https://github.com/Pranjal2041/FlashCUA",
-      "description": "Carnegie Mellon computer-use system that streams screen and speech input to open vision-language models and turns their output into mouse and keyboard actions, with clients for macOS, Windows, and Linux.",
+      "description": "Carnegie Mellon system that turns screen and speech input into mouse and keyboard actions using open vision-language models, with clients for macOS, Windows, and Linux. Caution: kit bring-up script pipes astral.sh/uv/install.sh to sh.",
       "tags": [
         "computer-use",
         "vision-language",

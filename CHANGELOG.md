@@ -3,6 +3,12 @@
 Dates in this file match `added_date` and `updated_date` values in `data/catalog.json`.
 The validator requires a `## YYYY-MM-DD` heading for every catalog date.
 
+## 2027-01-01
+
+### Changed
+
+- Added installer cautions for Omega, Sakana Code, and OpenHuman, whose docs offer curl-to-shell installs.
+
 ## 2026-12-31
 
 ### Added

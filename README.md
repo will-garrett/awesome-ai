@@ -8,7 +8,7 @@
 [![Entries](https://img.shields.io/badge/598%20entries-2563EB?style=flat-square)](#explore)
 [![Sections](https://img.shields.io/badge/16%20sections-0F766E?style=flat-square)](#explore)
 [![Validate](https://img.shields.io/github/actions/workflow/status/will-garrett/awesome-ai/validate.yml?branch=master&style=flat-square)](https://github.com/will-garrett/awesome-ai/actions/workflows/validate.yml)
-[![Updated](https://img.shields.io/badge/updated-2026--12--31-334155?style=flat-square)](#breakdown)
+[![Updated](https://img.shields.io/badge/updated-2027--01--01-334155?style=flat-square)](#breakdown)
 
 A curated directory of AI engineering tools, organized by what they are for. Each link goes to the project itself.
 
@@ -179,7 +179,7 @@ The directory follows the stack from models and data through protocols, agents, 
 - **[Cloudflare Code Mode MCP](https://github.com/cloudflare/mcp)** - Cloudflare Code Mode MCP server at mcp.cloudflare.com/mcp covering ~2,500 API endpoints in ~1,100 tokens via docs, search, execute, and whoami, with OAuth or API token auth. (`mcp`, `cloudflare`, `code-mode`, `token-efficiency`)
 - **[Vercel MCP Handler](https://github.com/vercel-labs/mcp-handler)** - Framework-agnostic HTTP adapter turning MCP SDK v2 servers into Web-standard Request/Response handlers for Next.js, Nuxt, SvelteKit, and Hono, serving the 2026-07-28 spec with 2025 Streamable HTTP fallback. (`mcp`, `http`, `typescript`, `vercel`, `adapter`)
 - **[Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server)** - Official Firecrawl MCP server that gives MCP clients web search, page scraping to Markdown, site crawling and mapping, document parsing, and browser interaction. (`mcp`, `web-scraping`, `search`, `firecrawl`)
-- **[PostHog tastelab](https://github.com/PostHog/tastelab)** [beta] - Local Rust MCP server through which a coding agent presents UI sketches and copy alternatives in a loopback browser page, then receives the user's choice, edits, comments, or drawing. (`mcp`, `rust`, `ui`, `design`, `human-in-the-loop`)
+- **[PostHog tastelab](https://github.com/PostHog/tastelab)** [beta] - Local Rust MCP server where a coding agent shows UI sketches and copy options on a loopback page and gets the user's edits back. Caution: quick install pipes the GitHub install.sh to sh; Cargo installs from source. (`mcp`, `rust`, `ui`, `design`, `human-in-the-loop`)
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
@@ -227,8 +227,8 @@ The directory follows the stack from models and data through protocols, agents, 
 - **[OpenBot](https://github.com/openbot-hub/openbot)** - Local-first multi-agent workspace that runs Codex, Claude Code, Gemini, and Grok together as a coordinated team on your computer. (`coding-agents`, `multi-agent`, `local-first`, `cli`)
 - **[Codex Security](https://github.com/openai/codex-security)** - OpenAI's open-source application-security harness: the `cs` CLI, a TypeScript SDK, a Codex plugin with 25 security skills (scanning, threat modeling, validation, fixes), and a GitHub Action, for finding, validating, and fixing vulnerabilities. (`openai`, `codex`, `security`, `cli`, `vulnerability-scanning`)
 - **[Multica](https://github.com/multica-ai/multica)** - Self-hostable, source-available team workspace and daemon connecting coding agents such as Claude Code, Codex, and Antigravity to a shared issue board for background checks and collaborative diff review. (`coding-agents`, `workspace`, `orchestration`, `self-hosted`, `collaboration`)
-- **[Sakana Code](https://github.com/SakanaAI/SakanaCode)** [beta] - Experimental Sakana AI coding agent: sakanacode-core owns the loop, sandbox, and credentials; the sakana CLI is a TUI/headless frontend; Rust and Go SDKs build Wasm plugins. (`coding-agents`, `cli`, `rust`, `sandbox`, `wasm`, `plugins`)
-- **[n8n Werk](https://github.com/n8n-io/werk)** [beta] - Desktop and CLI agent workspace from n8n Labs with its own multi-provider harness, Git worktree threads, triggered bots, MCP connections, and in-thread diagrams and component-based prototypes. (`coding-agents`, `desktop`, `worktrees`, `mcp`, `n8n`)
+- **[Sakana Code](https://github.com/SakanaAI/SakanaCode)** [beta] - Experimental Sakana AI coding agent: a Rust core owns the loop, sandbox, and credentials; the sakana CLI runs as a TUI or headless; Rust and Go SDKs build Wasm plugins. Caution: CLI installer pipes dl.code.sakana.ai script to sh. (`coding-agents`, `cli`, `rust`, `sandbox`, `wasm`, `plugins`)
+- **[n8n Werk](https://github.com/n8n-io/werk)** [beta] - Desktop and CLI agent workspace from n8n Labs with a multi-provider harness, Git worktrees, triggered bots, MCP, and in-thread prototypes. Caution: Linux installer pipes a downloaded script to sh and uses sudo for AppArmor. (`coding-agents`, `desktop`, `worktrees`, `mcp`, `n8n`)
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
@@ -292,7 +292,7 @@ The directory follows the stack from models and data through protocols, agents, 
 - **[Vercel just-bash](https://github.com/vercel-labs/just-bash)** - TypeScript simulated bash for AI agents with an in-memory virtual filesystem, Unix commands, isolated per-exec shell state, sqlite3 queries, and optional curl, Python, and JS/TS runtimes. (`bash`, `sandbox`, `virtual-filesystem`, `typescript`, `vercel`)
 - **[Agent Substrate](https://github.com/agent-substrate/substrate)** - Kubernetes runtime that runs untrusted agents in gVisor or microVM sandboxes and suspends idle ones, restoring them on demand so many mostly idle agents share fewer workers. (`sandbox`, `kubernetes`, `isolation`, `runtime`)
 - **[Alma](https://github.com/yetone/alma)** - Go/MyGo desktop app plus iOS and Android clients for herdr: Claude Code, Codex, and pi sessions show as chats, and Alma runs its own agent with skills, MCP, a sidebar browser, and local memory. Caution: browser skill can pipe pinchtab.com/install.sh to bash. (`herdr`, `coding-agents`, `desktop`, `mobile`, `mcp`, `skills`)
-- **[OpenHuman](https://github.com/tinyhumansai/openhuman)** [beta] - GPL-3.0 early-beta harness: openhuman-core/embed Rust crates, JSON-RPC CLI and TUI, and a Tauri desktop app with memory, MCP, skills, and browser/desktop tools. (`harness`, `rust`, `desktop`, `cli`, `mcp`, `tauri`)
+- **[OpenHuman](https://github.com/tinyhumansai/openhuman)** [beta] - GPL-3.0 early-beta harness with Rust crates, CLI, TUI, and a Tauri desktop app with memory, MCP, skills, and browser/desktop tools. Caution: Install scripts pipe downloaded code to bash or PowerShell. (`harness`, `rust`, `desktop`, `cli`, `mcp`, `tauri`)
 - **[OpenAI jillclimb](https://github.com/openai/jillclimb)** [beta] - Experimental embeddable Rust interpreters for untrusted JavaScript and WebAssembly. The host controls I/O, clocks, and randomness, sets fuel and memory budgets, and can save versioned execution snapshots. (`sandbox`, `javascript`, `webassembly`, `rust`, `openai`)
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
@@ -336,7 +336,7 @@ The directory follows the stack from models and data through protocols, agents, 
 - **[Zword](https://github.com/sai2fast/zword)** - Rust reverse-engineering engine shipping a CLI (`zword`), shared MCP server (`zword-mcp`), desktop preview (`gui/`), and bundled agent skill (`skills/zword`) that decompiles whole binaries, libraries, and firmware into typed C backed by original bytes. (`reverse-engineering`, `decompiler`, `rust`, `mcp`, `agent-skill`)
 - **[Vercel Agent Browser](https://github.com/vercel-labs/agent-browser)** - Shell-driven browser automation CLI and skill suite from Vercel Labs letting AI agents open pages, inspect accessibility trees, and act on elements, with Docker support, evals, and bundled platform skills. (`browser-automation`, `cli`, `accessibility-tree`, `vercel`, `agents`)
 - **[OfficeCLI](https://github.com/iOfficeAI/OfficeCLI)** - C# single-file CLI that treats .docx, .xlsx, and .pptx as path-addressable documents: create, query, edit, dump/batch, and HTML/PNG preview, plus format SKILL.md files. Caution: those skills pipe d.officecli.ai/install.sh to bash. (`cli`, `office`, `docx`, `xlsx`, `pptx`, `skills`)
-- **[FlashCUA](https://github.com/Pranjal2041/FlashCUA)** - Carnegie Mellon computer-use system that streams screen and speech input to open vision-language models and turns their output into mouse and keyboard actions, with clients for macOS, Windows, and Linux. (`computer-use`, `vision-language`, `open-models`, `desktop`)
+- **[FlashCUA](https://github.com/Pranjal2041/FlashCUA)** - Carnegie Mellon system that turns screen and speech input into mouse and keyboard actions using open vision-language models, with clients for macOS, Windows, and Linux. Caution: kit bring-up script pipes astral.sh/uv/install.sh to sh. (`computer-use`, `vision-language`, `open-models`, `desktop`)
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
@@ -508,7 +508,7 @@ The directory follows the stack from models and data through protocols, agents, 
 - **[Ruflo](https://github.com/ruvnet/ruflo)** - Multi-agent harness and orchestration runtime for deploying collaborative agent swarms and coordinating autonomous workflows. (`multi-agent`, `swarms`, `orchestration`, `harness`)
 - **[SoduWork](https://github.com/mdiri-ai/SoduWork)** - Self-hosted, multi-harness, multi-agent engine built for engineering teams running collaborative AI agents. (`multi-agent`, `self-hosted`, `teams`, `orchestration`)
 - **[EvoAgentX](https://github.com/ANative-Lab/EvoAgentX)** - Python framework that builds multi-agent workflows from a goal, scores them with built-in evaluators, and iteratively optimizes prompts and workflow structure. (`multi-agent`, `workflows`, `optimization`, `evaluation`)
-- **[Omega](https://github.com/future-agi/omega)** - TypeScript packages for durable agent teams, with CLI/TUI, Studio, memory, societies, and a stdlib Python client for omega serve. Caution: Debian docs use sudo apt-get -y for venv tools; install.sh stays in ~/.local without sudo. (`agent-framework`, `typescript`, `python`, `cli`, `memory`, `orchestration`)
+- **[Omega](https://github.com/future-agi/omega)** - TypeScript framework for durable agent teams with CLI/TUI, Studio, memory, and a Python client. Caution: Optional installer pipes a GitHub script to sh; Debian docs use sudo apt for dependencies. (`agent-framework`, `typescript`, `python`, `cli`, `memory`, `orchestration`)
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
