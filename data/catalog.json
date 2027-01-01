@@ -10354,6 +10354,185 @@
       "added_date": "2026-12-31",
       "updated_date": "2026-12-31",
       "status": "beta"
+    },
+    {
+      "id": "unkernel-rs",
+      "name": "unkernel-rs",
+      "section": "harness-engineering",
+      "ecosystem": "open-source",
+      "category": "engine",
+      "url": "https://github.com/NJannasch/unkernel-rs",
+      "description": "Rust/Wasmtime library, Python bindings, CLI, and MCP server that run disposable Linux 7.x VMs without Docker or KVM, with copy-on-write mounts, VM snapshots, and networking off by default.",
+      "tags": [
+        "sandbox",
+        "wasm",
+        "linux",
+        "rust",
+        "mcp",
+        "code-execution"
+      ],
+      "added_date": "2027-01-01",
+      "updated_date": "2027-01-01",
+      "status": "beta"
+    },
+    {
+      "id": "agentic-resource-discovery",
+      "name": "Agentic Resource Discovery 1.0",
+      "section": "mcps",
+      "ecosystem": "open-source",
+      "category": "repo",
+      "url": "https://github.com/ards-project/ard-spec",
+      "description": "Open protocol and JSON-LD schemas for publishing domain-anchored catalogs of MCP servers, agent cards, skills, and APIs, with federated search, provenance manifests, and conformance tests.",
+      "tags": [
+        "protocol",
+        "discovery",
+        "mcp",
+        "agents",
+        "json-ld",
+        "specification"
+      ],
+      "added_date": "2027-01-01",
+      "updated_date": "2027-01-01",
+      "status": "active"
+    },
+    {
+      "id": "open-factory-spec",
+      "name": "Open Factory Spec",
+      "section": "harness-engineering",
+      "ecosystem": "open-source",
+      "category": "repo",
+      "url": "https://github.com/warpdotdev/open-factory-spec",
+      "description": "Warp's v0.2 specification and JSON Schemas for describing software factories in a repository: factory.yaml plus worker prompts, staged workflows, runners, event automations, scorers, and benchmarks.",
+      "tags": [
+        "specification",
+        "harness",
+        "coding-agents",
+        "workflows",
+        "yaml",
+        "warp"
+      ],
+      "added_date": "2027-01-01",
+      "updated_date": "2027-01-01",
+      "status": "beta"
+    },
+    {
+      "id": "picgrep",
+      "name": "picgrep",
+      "section": "agentic-tooling",
+      "ecosystem": "open-source",
+      "category": "cli",
+      "url": "https://github.com/sunmodza/picgrep",
+      "description": "Rust CLI and MCP server that searches local image folders with object counts, spatial relations, OCR, and CLIP queries, returning matches or labeled contact sheets. Caution: first run downloads starter model packs.",
+      "tags": [
+        "image-search",
+        "cli",
+        "rust",
+        "mcp",
+        "computer-vision",
+        "ocr"
+      ],
+      "added_date": "2027-01-01",
+      "updated_date": "2027-01-01",
+      "status": "active"
+    },
+    {
+      "id": "lastkv",
+      "name": "LastKV",
+      "section": "local-models",
+      "ecosystem": "open-source",
+      "category": "engine",
+      "url": "https://github.com/Zefan-Cai/LastKV",
+      "description": "PyTorch and Triton library for models that share one layer's KV cache, covering language, video, and 3D generation, with a Hugging Face retrofit CLI and an opt-in vLLM serving plugin.",
+      "tags": [
+        "kv-cache",
+        "inference",
+        "pytorch",
+        "triton",
+        "vllm",
+        "long-context"
+      ],
+      "added_date": "2027-01-01",
+      "updated_date": "2027-01-01",
+      "status": "beta"
+    },
+    {
+      "id": "nvidia-solospec",
+      "name": "NVIDIA SoloSpec",
+      "section": "local-models",
+      "ecosystem": "open-source",
+      "category": "repo",
+      "url": "https://github.com/NVlabs/SoloSpec",
+      "description": "Speculative decoding in which a LoRA adapter drafts tokens that the same frozen model verifies; includes PyTorch inference, adapter training, and SGLang and vLLM serving code for Qwen, DiffusionGemma, and Nemotron.",
+      "tags": [
+        "speculative-decoding",
+        "inference",
+        "lora",
+        "sglang",
+        "vllm",
+        "nvidia"
+      ],
+      "added_date": "2027-01-01",
+      "updated_date": "2027-01-01",
+      "status": "active"
+    },
+    {
+      "id": "bytedance-invariant-kernel",
+      "name": "ByteDance Invariant Kernel",
+      "section": "training-and-fine-tuning",
+      "ecosystem": "open-source",
+      "category": "engine",
+      "url": "https://github.com/bytedance/Invariant-kernel",
+      "description": "CuTe, CUDA, and Triton kernels that fix reduction order so LLM rollouts and training produce identical results; plugs into vLLM, Transformers, VeRL, and VeOmni. Targets NVIDIA B200 GPUs.",
+      "tags": [
+        "reinforcement-learning",
+        "cuda",
+        "triton",
+        "determinism",
+        "training",
+        "inference"
+      ],
+      "added_date": "2027-01-01",
+      "updated_date": "2027-01-01",
+      "status": "beta"
+    },
+    {
+      "id": "simeron-marlin",
+      "name": "Marlin KV",
+      "section": "local-models",
+      "ecosystem": "open-source",
+      "category": "repo",
+      "url": "https://github.com/simeronAI/marlin",
+      "description": "Apache-2.0 PyTorch reference implementation for looped language models: maps intermediate hidden states into reusable prefix memory slots without adding model parameters, with ablation experiments and evaluation results.",
+      "tags": [
+        "looped-models",
+        "kv-cache",
+        "pytorch",
+        "research",
+        "inference"
+      ],
+      "added_date": "2027-01-01",
+      "updated_date": "2027-01-01",
+      "status": "beta"
+    },
+    {
+      "id": "anydive",
+      "name": "AnyDive",
+      "section": "harness-engineering",
+      "ecosystem": "open-source",
+      "category": "framework",
+      "url": "https://github.com/jd-opensource/AnyDive",
+      "description": "JD's Joy Future Academy project with an Electron desktop assistant for interruptible voice control, an Android app, and benchmarks for computer use, AndroidWorld, and simulated robot arms.",
+      "tags": [
+        "computer-use",
+        "voice",
+        "robotics",
+        "android",
+        "benchmarks",
+        "desktop"
+      ],
+      "added_date": "2027-01-01",
+      "updated_date": "2027-01-01",
+      "status": "beta"
     }
   ]
 }
