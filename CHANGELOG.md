@@ -3,6 +3,12 @@
 Dates in this file match `added_date` and `updated_date` values in `data/catalog.json`.
 The validator requires a `## YYYY-MM-DD` heading for every catalog date.
 
+## 2026-12-31
+
+### Added
+
+- 6 live-verified entries: Alma and OpenHuman in Harness Engineering; Sakana Code in Coding Agents & AI IDEs; OfficeCLI in Agentic Tooling & Memory; Omega in Agent Frameworks & Orchestration; Chicane in Evals & Observability.
+
 ## 2026-12-29
 
 ### Added
