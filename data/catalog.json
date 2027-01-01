@@ -10666,7 +10666,7 @@
       "ecosystem": "open-source",
       "category": "cli",
       "url": "https://github.com/sunmodza/picgrep",
-      "description": "Rust CLI and MCP server that searches local image folders with object counts, spatial relations, OCR, and CLIP queries, returning matches or labeled contact sheets. Caution: first run downloads starter model packs.",
+      "description": "Rust CLI and MCP server for local image search by objects, spatial relations, OCR, and CLIP. Caution: Installer pipes sunmodza.github.io/picgrep scripts to sh or PowerShell; first run downloads starter model packs.",
       "tags": [
         "image-search",
         "cli",
