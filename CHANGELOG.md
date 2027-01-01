@@ -5,6 +5,10 @@ The validator requires a `## YYYY-MM-DD` heading for every catalog date.
 
 ## 2027-01-01
 
+### Added
+
+- 9 live-verified entries: unkernel-rs, Open Factory Spec, and AnyDive in Harness Engineering; Agentic Resource Discovery 1.0 in MCPs & Protocol Tools; picgrep in Agentic Tooling & Memory; LastKV, NVIDIA SoloSpec, and Marlin KV in Local Models & Inference; ByteDance Invariant Kernel in Training, Fine-Tuning & Data.
+
 ### Changed
 
 - Added installer cautions for Omega, Sakana Code, and OpenHuman, whose docs offer curl-to-shell installs.

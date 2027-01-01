@@ -5,7 +5,7 @@
 <img alt="Awesome AI" src="assets/banner.jpg" width="100%">
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
-[![Entries](https://img.shields.io/badge/598%20entries-2563EB?style=flat-square)](#explore)
+[![Entries](https://img.shields.io/badge/607%20entries-2563EB?style=flat-square)](#explore)
 [![Sections](https://img.shields.io/badge/16%20sections-0F766E?style=flat-square)](#explore)
 [![Validate](https://img.shields.io/github/actions/workflow/status/will-garrett/awesome-ai/validate.yml?branch=master&style=flat-square)](https://github.com/will-garrett/awesome-ai/actions/workflows/validate.yml)
 [![Updated](https://img.shields.io/badge/updated-2027--01--01-334155?style=flat-square)](#breakdown)
@@ -22,11 +22,11 @@ A curated directory of AI engineering tools, organized by what they are for. Eac
 
 | Category | Entries | Focus |
 | --- | ---: | --- |
-| 🧠 [Local Models & Inference](#local-models) | 41 | Runtimes and engines for running, serving, and fine-tuning models on your own hardware. |
-| 🔌 [MCPs & Protocol Tools](#mcps) | 50 | The Model Context Protocol specification, official SDKs, and servers that expose tools to hosts. |
+| 🧠 [Local Models & Inference](#local-models) | 44 | Runtimes and engines for running, serving, and fine-tuning models on your own hardware. |
+| 🔌 [MCPs & Protocol Tools](#mcps) | 51 | The Model Context Protocol specification, official SDKs, and servers that expose tools to hosts. |
 | 💻 [Coding Agents & AI IDEs](#coding-agents) | 40 | Terminal and editor products for writing, reviewing, and shipping code with a model. |
-| 🛠️ [Harness Engineering](#harness-engineering) | 56 | Sandboxes, agent loops, computer-use runtimes, and durable execution for agents. |
-| 🧰 [Agentic Tooling & Memory](#agentic-tooling) | 34 | Memory, search, browsers, and tools that agents use while they work. |
+| 🛠️ [Harness Engineering](#harness-engineering) | 59 | Sandboxes, agent loops, computer-use runtimes, and durable execution for agents. |
+| 🧰 [Agentic Tooling & Memory](#agentic-tooling) | 35 | Memory, search, browsers, and tools that agents use while they work. |
 | 🧩 [Skills & Plugins](#skills-and-plugins) | 57 | Portable skills, plugin marketplaces, and project instruction files. |
 | 📦 [SDKs & APIs](#sdks-and-apis) | 46 | Client libraries, HTTP APIs, and gateways for calling models. |
 | 🕸️ [Agent Frameworks & Orchestration](#agent-frameworks) | 42 | Libraries for tools, handoffs, workflows, and multi-step orchestration. |
@@ -34,7 +34,7 @@ A curated directory of AI engineering tools, organized by what they are for. Eac
 | 🧮 [Ontologies & Formal Verification](#ontologies-formal-verification) | 25 | Ontology engines, semantic knowledge graphs, and theorem provers that give AI systems structured, checkable knowledge. |
 | 📈 [Evals & Observability](#evals-and-observability) | 37 | Tracing, evaluation, scoring, and memory for systems running in production. |
 | 🏗️ [System Design & AI Architecture](#system-design-and-architecture) | 25 | Courses, primers, and infrastructure for designing and serving AI systems. |
-| 🎯 [Training, Fine-Tuning & Data](#training-and-fine-tuning) | 26 | Frameworks and recipes for pre-training, fine-tuning, and post-training models. |
+| 🎯 [Training, Fine-Tuning & Data](#training-and-fine-tuning) | 27 | Frameworks and recipes for pre-training, fine-tuning, and post-training models. |
 | 🗂️ [Training Data & Dataset Pipelines](#training-data-and-pipelines) | 26 | Curation, labeling, synthetic data, and pipelines that prepare training sets. |
 | 🎨 [Multimodal, Voice & Media](#multimodal-and-generative) | 32 | Speech, vision, image, video, music, and 3D generation models and tools. |
 | 💬 [AI Apps, Chat UIs & Workflows](#apps-and-workflows) | 33 | Chat interfaces, app builders, and workflow platforms for using models. |
@@ -64,11 +64,11 @@ The directory follows the stack from models and data through protocols, agents, 
 
 | Ecosystem | Share | Count |
 | --- | --- | ---: |
-| Open Source | `█████████░░░` 74% | 443 |
-| Cross-Ecosystem | `██░░░░░░░░░░` 15% | 88 |
+| Open Source | `█████████░░░` 74% | 452 |
+| Cross-Ecosystem | `██░░░░░░░░░░` 14% | 88 |
 | Claude | `█░░░░░░░░░░░` 5% | 32 |
 | OpenAI | `█░░░░░░░░░░░` 4% | 26 |
-| Grok Build | `█░░░░░░░░░░░` 2% | 9 |
+| Grok Build | `█░░░░░░░░░░░` 1% | 9 |
 
 </details>
 
@@ -78,7 +78,7 @@ The directory follows the stack from models and data through protocols, agents, 
 
 ## 🧠 Local Models & Inference
 
-*41 entries · Runtimes and engines for running, serving, and fine-tuning models on your own hardware.*
+*44 entries · Runtimes and engines for running, serving, and fine-tuning models on your own hardware.*
 
 - **[Ollama](https://github.com/ollama/ollama)** - Run and serve open-weight LLMs locally with a simple CLI and REST API. (`ollama`, `local`, `inference`)
 - **[llama.cpp](https://github.com/ggml-org/llama.cpp)** - C/C++ inference engine for GGUF models on CPU and GPU, with an OpenAI-compatible server. (`llama-cpp`, `gguf`, `inference`)
@@ -121,6 +121,9 @@ The directory follows the stack from models and data through protocols, agents, 
 - **[uzu](https://github.com/trymirai/uzu)** - MIT-licensed Rust and Swift local AI model inference engine (crates + Package.swift) targeting Apple Silicon with Mirai quantization checkpoints and published throughput and memory benchmarks. (`local-inference`, `apple-silicon`, `rust`, `swift`, `quantization`)
 - **[Xinference](https://github.com/xorbitsai/inference)** - Open-source distributed inference platform serving 400+ built-in LLM, vision, embedding, reranking, audio, image, and video models on local or cluster hardware via Web UI, OpenAI-compatible APIs, Python SDK, and CLI. (`inference`, `distributed`, `local-llm`, `openai-compatible`, `multimodal`)
 - **[Inferrax](https://github.com/erfanzar/inferrax)** - Native Rust and Metal inference for Apple Silicon that memory-maps MLX SafeTensors or its own .rax checkpoints, stores prefix KV caches on SSD, and serves OpenAI- and Anthropic-compatible streaming APIs. (`rust`, `metal`, `apple-silicon`, `inference`, `moe`)
+- **[LastKV](https://github.com/Zefan-Cai/LastKV)** [beta] - PyTorch and Triton library for models that share one layer's KV cache, covering language, video, and 3D generation, with a Hugging Face retrofit CLI and an opt-in vLLM serving plugin. (`kv-cache`, `inference`, `pytorch`, `triton`, `vllm`, `long-context`)
+- **[NVIDIA SoloSpec](https://github.com/NVlabs/SoloSpec)** - Speculative decoding in which a LoRA adapter drafts tokens that the same frozen model verifies; includes PyTorch inference, adapter training, and SGLang and vLLM serving code for Qwen, DiffusionGemma, and Nemotron. (`speculative-decoding`, `inference`, `lora`, `sglang`, `vllm`, `nvidia`)
+- **[Marlin KV](https://github.com/simeronAI/marlin)** [beta] - Apache-2.0 PyTorch reference implementation for looped language models: maps intermediate hidden states into reusable prefix memory slots without adding model parameters, with ablation experiments and evaluation results. (`looped-models`, `kv-cache`, `pytorch`, `research`, `inference`)
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
@@ -128,7 +131,7 @@ The directory follows the stack from models and data through protocols, agents, 
 
 ## 🔌 MCPs & Protocol Tools
 
-*50 entries · The Model Context Protocol specification, official SDKs, and servers that expose tools to hosts.*
+*51 entries · The Model Context Protocol specification, official SDKs, and servers that expose tools to hosts.*
 
 - **[Model Context Protocol Specification](https://github.com/modelcontextprotocol/modelcontextprotocol)** - Specification, schema, and docs for the Model Context Protocol. (`mcp`, `specification`, `protocol`)
 - **[MCP Reference Servers](https://github.com/modelcontextprotocol/servers)** - Official reference MCP servers such as Fetch, Filesystem, Git, Memory, and Time. (`mcp`, `servers`, `reference`)
@@ -180,6 +183,7 @@ The directory follows the stack from models and data through protocols, agents, 
 - **[Vercel MCP Handler](https://github.com/vercel-labs/mcp-handler)** - Framework-agnostic HTTP adapter turning MCP SDK v2 servers into Web-standard Request/Response handlers for Next.js, Nuxt, SvelteKit, and Hono, serving the 2026-07-28 spec with 2025 Streamable HTTP fallback. (`mcp`, `http`, `typescript`, `vercel`, `adapter`)
 - **[Firecrawl MCP Server](https://github.com/firecrawl/firecrawl-mcp-server)** - Official Firecrawl MCP server that gives MCP clients web search, page scraping to Markdown, site crawling and mapping, document parsing, and browser interaction. (`mcp`, `web-scraping`, `search`, `firecrawl`)
 - **[PostHog tastelab](https://github.com/PostHog/tastelab)** [beta] - Local Rust MCP server where a coding agent shows UI sketches and copy options on a loopback page and gets the user's edits back. Caution: quick install pipes the GitHub install.sh to sh; Cargo installs from source. (`mcp`, `rust`, `ui`, `design`, `human-in-the-loop`)
+- **[Agentic Resource Discovery 1.0](https://github.com/ards-project/ard-spec)** - Open protocol and JSON-LD schemas for publishing domain-anchored catalogs of MCP servers, agent cards, skills, and APIs, with federated search, provenance manifests, and conformance tests. (`protocol`, `discovery`, `mcp`, `agents`, `json-ld`, `specification`)
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
@@ -236,7 +240,7 @@ The directory follows the stack from models and data through protocols, agents, 
 
 ## 🛠️ Harness Engineering
 
-*56 entries · Sandboxes, agent loops, computer-use runtimes, and durable execution for agents.*
+*59 entries · Sandboxes, agent loops, computer-use runtimes, and durable execution for agents.*
 
 - **[E2B](https://github.com/e2b-dev/e2b)** - Open-source SDK and platform for spinning up secure, isolated sandboxes where AI agents run code and tools. (`sandbox`, `code-execution`, `firecracker`, `agents`)
 - **[Microsandbox](https://github.com/superradcompany/microsandbox)** - Local-first microVM runtime for running untrusted agent-generated code in lightweight, isolated sandboxes. (`sandbox`, `microvm`, `local-first`, `code-execution`)
@@ -294,6 +298,9 @@ The directory follows the stack from models and data through protocols, agents, 
 - **[Alma](https://github.com/yetone/alma)** - Go/MyGo desktop app plus iOS and Android clients for herdr: Claude Code, Codex, and pi sessions show as chats, and Alma runs its own agent with skills, MCP, a sidebar browser, and local memory. Caution: browser skill can pipe pinchtab.com/install.sh to bash. (`herdr`, `coding-agents`, `desktop`, `mobile`, `mcp`, `skills`)
 - **[OpenHuman](https://github.com/tinyhumansai/openhuman)** [beta] - GPL-3.0 early-beta harness with Rust crates, CLI, TUI, and a Tauri desktop app with memory, MCP, skills, and browser/desktop tools. Caution: Install scripts pipe downloaded code to bash or PowerShell. (`harness`, `rust`, `desktop`, `cli`, `mcp`, `tauri`)
 - **[OpenAI jillclimb](https://github.com/openai/jillclimb)** [beta] - Experimental embeddable Rust interpreters for untrusted JavaScript and WebAssembly. The host controls I/O, clocks, and randomness, sets fuel and memory budgets, and can save versioned execution snapshots. (`sandbox`, `javascript`, `webassembly`, `rust`, `openai`)
+- **[unkernel-rs](https://github.com/NJannasch/unkernel-rs)** [beta] - Rust/Wasmtime library, Python bindings, CLI, and MCP server that run disposable Linux 7.x VMs without Docker or KVM, with copy-on-write mounts, VM snapshots, and networking off by default. (`sandbox`, `wasm`, `linux`, `rust`, `mcp`, `code-execution`)
+- **[Open Factory Spec](https://github.com/warpdotdev/open-factory-spec)** [beta] - Warp's v0.2 specification and JSON Schemas for describing software factories in a repository: factory.yaml plus worker prompts, staged workflows, runners, event automations, scorers, and benchmarks. (`specification`, `harness`, `coding-agents`, `workflows`, `yaml`, `warp`)
+- **[AnyDive](https://github.com/jd-opensource/AnyDive)** [beta] - JD's Joy Future Academy project with an Electron desktop assistant for interruptible voice control, an Android app, and benchmarks for computer use, AndroidWorld, and simulated robot arms. (`computer-use`, `voice`, `robotics`, `android`, `benchmarks`, `desktop`)
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
@@ -301,7 +308,7 @@ The directory follows the stack from models and data through protocols, agents, 
 
 ## 🧰 Agentic Tooling & Memory
 
-*34 entries · Memory, search, browsers, and tools that agents use while they work.*
+*35 entries · Memory, search, browsers, and tools that agents use while they work.*
 
 - **[Claude-Mem](https://github.com/thedotmack/claude-mem)** - Persistent memory for coding agents that captures what happens during sessions, compresses it, and injects relevant context into later sessions. (`memory`, `context`, `claude-code`)
 - **[Firecrawl](https://github.com/firecrawl/firecrawl)** - Knowledge infrastructure that lets agents search, read, and act on the web, returning clean content through an API, SDKs, and MCP. (`web-scraping`, `crawling`, `mcp`, `agent-data`)
@@ -337,6 +344,7 @@ The directory follows the stack from models and data through protocols, agents, 
 - **[Vercel Agent Browser](https://github.com/vercel-labs/agent-browser)** - Shell-driven browser automation CLI and skill suite from Vercel Labs letting AI agents open pages, inspect accessibility trees, and act on elements, with Docker support, evals, and bundled platform skills. (`browser-automation`, `cli`, `accessibility-tree`, `vercel`, `agents`)
 - **[OfficeCLI](https://github.com/iOfficeAI/OfficeCLI)** - C# single-file CLI that treats .docx, .xlsx, and .pptx as path-addressable documents: create, query, edit, dump/batch, and HTML/PNG preview, plus format SKILL.md files. Caution: those skills pipe d.officecli.ai/install.sh to bash. (`cli`, `office`, `docx`, `xlsx`, `pptx`, `skills`)
 - **[FlashCUA](https://github.com/Pranjal2041/FlashCUA)** - Carnegie Mellon system that turns screen and speech input into mouse and keyboard actions using open vision-language models, with clients for macOS, Windows, and Linux. Caution: kit bring-up script pipes astral.sh/uv/install.sh to sh. (`computer-use`, `vision-language`, `open-models`, `desktop`)
+- **[picgrep](https://github.com/sunmodza/picgrep)** - Rust CLI and MCP server for local image search by objects, spatial relations, OCR, and CLIP. Caution: Installer pipes sunmodza.github.io/picgrep scripts to sh or PowerShell; first run downloads starter model packs. (`image-search`, `cli`, `rust`, `mcp`, `computer-vision`, `ocr`)
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
@@ -667,7 +675,7 @@ The directory follows the stack from models and data through protocols, agents, 
 
 ## 🎯 Training, Fine-Tuning & Data
 
-*26 entries · Frameworks and recipes for pre-training, fine-tuning, and post-training models.*
+*27 entries · Frameworks and recipes for pre-training, fine-tuning, and post-training models.*
 
 - **[Axolotl](https://github.com/axolotl-ai-cloud/axolotl)** - YAML-configured framework for fine-tuning, LoRA/QLoRA, and preference/RL post-training of open LLMs across single and multi-GPU setups. (`fine-tuning`, `lora`, `post-training`, `axolotl`)
 - **[LLaMA-Factory](https://github.com/hiyouga/LlamaFactory)** - Unified fine-tuning toolkit for 100+ LLMs and VLMs supporting full, LoRA, and QLoRA training with a no-code web UI. (`fine-tuning`, `lora`, `vlm`, `llama-factory`)
@@ -695,6 +703,7 @@ The directory follows the stack from models and data through protocols, agents, 
 - **[Triton](https://github.com/triton-lang/triton)** - Language and compiler for writing efficient GPU kernels in Python, underpinning many custom training and attention kernels. (`gpu`, `kernels`, `compiler`, `cuda`)
 - **[Transformer Engine](https://github.com/NVIDIA/TransformerEngine)** - NVIDIA library that accelerates Transformer training and inference with optimized kernels and FP8/FP4 low-precision support on recent GPUs. (`kernels`, `fp8`, `efficiency`, `nvidia`)
 - **[Hugging Face SmolSwarm](https://github.com/huggingface/smol-swarm)** - Training recipes that collect multi-agent demonstrations with Legion, filter them using task verifiers, self-distill the base model with TRL, and compare trained teams against independent and serial agents. (`multi-agent`, `fine-tuning`, `distillation`, `huggingface`, `trl`)
+- **[ByteDance Invariant Kernel](https://github.com/bytedance/Invariant-kernel)** [beta] - CuTe, CUDA, and Triton kernels that fix reduction order so LLM rollouts and training produce identical results; plugs into vLLM, Transformers, VeRL, and VeOmni. Targets NVIDIA B200 GPUs. (`reinforcement-learning`, `cuda`, `triton`, `determinism`, `training`, `inference`)
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
 
